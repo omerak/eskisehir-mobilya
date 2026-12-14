@@ -54,7 +54,7 @@ import {promo} from './banner.mjs';
   return `<article>
    <header class="journal-head"><div class="wrap">
     <nav aria-label="Sayfa yolu" class="breadcrumbs"><a href="../../">Ana Sayfa</a><span>/</span><a href="../">Blog</a><span>/</span><span aria-current="page">${p.kategori}</span></nav>
-    <div class="journal-intro"><div>${metaLine(p)}<h1>${html(p.title)}</h1><p class="journal-author">${firma.ad} <span>·</span> <time datetime="${stamp}">${dateLabel}</time></p></div>
+    <div class="journal-intro"><div>${metaLine(p)}<h1>${html(p.title)}</h1><p class="journal-author"><a href="../../hakkimizda/" rel="author">${firma.ad}</a> <span>·</span> <time datetime="${stamp}">${dateLabel}</time></p></div>
     ${photo(p,'../../',true,'journal-hero')}</div>
    </div></header>
    <div class="wrap story-layout">

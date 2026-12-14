@@ -11,7 +11,8 @@
 Siteyi güncellemek için Node.js 20 veya daha yeni bir sürüm yeterlidir. Harici paket ve veritabanı gerekmez.
 
 - `src/icerik.mjs` içinde telefon, Instagram, çalışma saati, alan adı, hizmet içerikleri ve görsel bilgileri bulunur.
-- `build.mjs` ana sayfayı, 7 hizmet sayfasını, blog dizinini, 15 rehberi, site haritasını ve robots.txt dosyasını oluşturur.
+- `build.mjs` ana sayfayı, Hakkımızda sayfasını, 7 hizmet sayfasını, blog dizinini, 15 rehberi, site haritasını ve robots.txt dosyasını oluşturur.
+- `src/hakkimizda.mjs` ekibin tanıtımını ve AboutPage verisini, `src/hakkimizda.css` sayfa tasarımını içerir. Kapak için yapay zekâyla üretilen temsili atölye görselinin üç WebP sürümü `src/assets/images/mobilya-imalati-olcu-*` adıyla saklanır.
 - `src/ortak.mjs` ortak menüleri, üst ve alt bölümleri, meta etiketleri ve yapılandırılmış verileri içerir.
 - `src/site.css`, `src/site.js`, `src/marka.svg` ve `src/icons.json` görünümü ve etkileşimleri belirler.
 - WebP görselleri ve sosyal paylaşım fotoğrafı `src/assets/images` içinde, Türkçe destekli Inter dosyaları `src/assets/fonts` içindedir. Derleme bu kaynakları yayına hazır sürüme kopyalar.

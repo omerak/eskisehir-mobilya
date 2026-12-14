@@ -31,20 +31,23 @@ function brand(prefix) {
     <img src="${prefix}assets/marka.svg" alt="" width="48" height="52"><span>Eskişehir<br>Mobilya</span>
   </a>`;
 }
-function header(prefix,blog) {
+function header(prefix,view) {
+  const about = view?.kind === 'about';
+  const blog = view && !about;
   return `<a class="skip" href="#icerik">İçeriğe geç</a>
   <header class="topbar">
     <div class="wrap top-row">
       ${brand(prefix)}
       <nav class="nav" id="main-nav" aria-label="Ana menü">
         <a class="nav-link" data-section="anasayfa" href="${prefix}#anasayfa" ${!prefix?'aria-current="page"':''}>Ana Sayfa</a>
+        <a class="nav-link" href="${prefix}hakkimizda/" ${about?'aria-current="page"':''}>Hakkımızda</a>
         <div class="dropdown">
-          <a class="nav-link" data-section="hizmetler" href="${prefix}#hizmetler" ${prefix&&!blog?'aria-current="true"':''}>Hizmetlerimiz</a>
+          <a class="nav-link" data-section="hizmetler" href="${prefix}#hizmetler" ${prefix&&!view?'aria-current="true"':''}>Hizmetlerimiz</a>
           <button type="button" class="drop-toggle" aria-label="Hizmet listesini aç" aria-controls="service-menu" aria-expanded="false">${icon('ChevronDown',16)}</button>
           <div class="subnav" id="service-menu" hidden>${tumHizmetler.map(s=>`<a href="${prefix}${s.yol}/">${s.ad}</a>`).join('')}</div>
         </div>
         <a class="nav-link" data-section="surec" href="${prefix}#surec">Nasıl Çalışıyoruz?</a>
-        <a class="nav-link" data-section="sorular" href="${blog&&!blog.post?prefix:''}#sorular">Sık Sorulanlar</a>
+        <a class="nav-link" data-section="sorular" href="${view&&!view.post?prefix:''}#sorular">Sık Sorulanlar</a>
         <a class="nav-link" href="${prefix}blog/" ${blog?'aria-current="page"':''}>Blog</a>
         <a class="nav-link" data-section="iletisim" href="#iletisim">İletişim</a>
         <a class="button primary mob-only" href="${whats}" ${dis}>${icon('WhatsApp',22)}WhatsApp’tan Fiyat Al</a>
@@ -100,7 +103,7 @@ function footer(prefix,s){
           <p>${icon('Clock',20)}Her gün ${firma.saat.join(' – ')}</p>
         </div>
       </div>
-      <div class="credit"><span>© ${new Date().getFullYear()} Eskişehir Mobilya</span><a href="${prefix}blog/">Montaj rehberi</a><a href="#anasayfa">Sayfa başına dön</a></div>
+      <div class="credit"><span>© ${new Date().getFullYear()} Eskişehir Mobilya</span><a href="${prefix}hakkimizda/">Hakkımızda</a><a href="${prefix}blog/">Montaj rehberi</a><a href="#anasayfa">Sayfa başına dön</a></div>
     </div>
   </footer>
   <aside class="quick" hidden aria-label="Hızlı iletişim">
@@ -127,11 +130,13 @@ const metadata=s=>{
   return {graph,url,title,desc};
 };
 
-export function page(content,s=null,blog=null) {
-  const prefix=blog?blog.prefix:s?'../':'';
-  const {url,desc,title,graph}=blog||metadata(s);
-  if(blog)graph.unshift(org);
-  const social=blog?blog.social:s?site+'assets/images/'+s.resim+'-1280.webp':site+'assets/images/eskisehir-mobilya-montaji.jpg';
+export function page(content,s=null,view=null) {
+  const prefix=view?view.prefix:s?'../':'';
+  const spec=view||metadata(s);
+  const {url,desc,title}=spec;
+  const graph=view?[org,...spec.graph]:spec.graph;
+  const social=view?view.social:s?site+'assets/images/'+s.resim+'-1280.webp':site+'assets/images/eskisehir-mobilya-montaji.jpg';
+  const pageClass=view?.kind==='about'?'about':view?(view.post?'journal-post':'journal-index'):s?'detail':'home';
   return `<!doctype html>
 <html lang="tr">
 <head>
@@ -146,17 +151,18 @@ export function page(content,s=null,blog=null) {
   <link rel="preload" href="${prefix}assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="${prefix}assets/fonts/inter-latin-ext-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <meta property="og:site_name" content="${firma.ad}">
-  <meta property="og:type" content="${blog?.post?'article':'website'}">
-  ${blog?.post?'<meta property="article:published_time" content="'+blog.stamp+'">':''}
+  <meta property="og:type" content="${view?.post?'article':'website'}">
+  ${view?.post?'<meta property="article:published_time" content="'+view.stamp+'">':''}
   <meta property="og:locale" content="tr_TR">
   <meta property="og:title" content="${html(title)}">
   <meta property="og:description" content="${html(desc)}">
   <meta property="og:url" content="${url}">
   <meta property="og:image" content="${social}">
-  <meta property="og:image:alt" content="${html(blog?.alt||gorseller[s?.resim||'eskisehir-mobilya-montaji'].alt)}">
+  <meta property="og:image:alt" content="${html(view?.alt||gorseller[s?.resim||'eskisehir-mobilya-montaji'].alt)}">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="${prefix}assets/site.css">
   <link rel="stylesheet" href="${prefix}assets/blog.css">
+  ${pageClass==='about'?'<link rel="stylesheet" href="'+prefix+'assets/hakkimizda.css">':''}
   <script>
     if (location.hostname === "${new URL(site).hostname}") {
       const tag = document.createElement('script');
@@ -172,10 +178,10 @@ export function page(content,s=null,blog=null) {
   <script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org','@graph':graph})}</script>
   <script defer src="${prefix}assets/site.js"></script>
 </head>
-<body id="anasayfa" class="${blog?(blog.post?'journal-post':'journal-index'):s?'detail':'home'}">
-  ${header(prefix,blog)}
+<body id="anasayfa" class="${pageClass}">
+  ${header(prefix,view)}
   <main id="icerik">${content}</main>
-  ${footer(prefix,blog?.service||s)}
+  ${footer(prefix,view?.service||s)}
 </body>
 </html>\n`.replace(/[ \t]+$/gm, '');
 }

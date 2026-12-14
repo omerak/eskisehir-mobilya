@@ -1,4 +1,5 @@
 import {articles, article, index, selection, blogSpec} from './src/blog.mjs';
+import {about, aboutSpec} from './src/hakkimizda.mjs';
 import {readFileSync,mkdirSync,writeFileSync,copyFileSync,cpSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
 import {firma,hizmetler,hazir,sorular,tumHizmetler} from './src/icerik.mjs';
@@ -139,9 +140,11 @@ function detail(s){
 
 mkdirSync('dist/assets',{recursive:true});
 cpSync('src/assets','dist/assets',{recursive:true});
-for (const filename of ['marka.svg','site.css','site.js']) copyFileSync('src/'+filename,'dist/assets/'+filename);
+for (const filename of ['marka.svg','site.css','site.js','hakkimizda.css']) copyFileSync('src/'+filename,'dist/assets/'+filename);
 write('assets/blog.css',readFileSync('src/blog.css','utf8')+'\n'+readFileSync('src/banner.css','utf8'));
 write('index.html',page(hero+services+processBlock+selection()+faq(sorular)));
+mkdirSync('dist/hakkimizda',{recursive:true});
+write('hakkimizda/index.html',page(about(),null,aboutSpec));
 mkdirSync('dist/blog',{recursive:true});
 write('blog/index.html',page(index(),null,blogSpec()));
 for (const p of articles){
@@ -153,9 +156,10 @@ for (const service of tumHizmetler){
   write(service.yol+'/index.html',page(detail(service),service));
 }
 write('robots.txt','User-agent: *\nAllow: /\n\nSitemap: '+firma.alan+'sitemap.xml\n');
+const routes=['','hakkimizda/',...tumHizmetler.map(h=>h.yol+'/'),'blog/',...articles.map(p=>'blog/'+p.yol+'/')];
 write('sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${['',...tumHizmetler.map(h=>h.yol+'/'),'blog/',...articles.map(p=>'blog/'+p.yol+'/')].map(p=>`  <url><loc>${firma.alan+p}</loc></url>`).join('\n')}
+${routes.map(p=>`  <url><loc>${firma.alan+p}</loc></url>`).join('\n')}
 </urlset>
 `);
-console.log(2+tumHizmetler.length+articles.length+' sayfa hazır.');
+console.log(routes.length+' sayfa hazır.');

@@ -7,6 +7,10 @@ export const firma = {
 };
 
 export const gorseller = {
+  'mobilya-imalati-olcu': {
+    alt: 'Atölyede ahşap mobilya panelini gönye ve kalemle işaretleyen usta',
+    boyut: [1280, 853], kaynak: 'Temsili atölye görseli'
+  },
   'eskisehir-mobilya-montaji': {
     alt: 'Usta, beyaz dolabın üst tablasını gövdeyle birleştiriyor',
     boyut: [1280, 854], enler: [640, 960, 1280, 1680, 2160], kaynak: '2786745121'

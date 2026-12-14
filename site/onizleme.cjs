@@ -6,7 +6,7 @@ function uri(filename,mime) {
   return 'data:'+mime+';base64,'+fs.readFileSync('dist/assets/'+filename).toString('base64')
 }
 const pages={},media={};
-const css=(read('assets/site.css')+'\n'+read('assets/blog.css')).replace(/url\((fonts\/[^)]+)\)/g,(_,file)=>'url('+uri(file,'font/woff2')+')');
+const css=['site','blog','hakkimizda'].map(name=>read('assets/'+name+'.css')).join('\n').replace(/url\((fonts\/[^)]+)\)/g,(_,file)=>'url('+uri(file,'font/woff2')+')');
 const master='https://eskisehirmobilya.com/';
 const directories=[...read('sitemap.xml').matchAll(/<loc>(.*?)<\/loc>/g)].map(([,s])=>new URL(s).pathname.slice(1));
 for(const dir of directories) {

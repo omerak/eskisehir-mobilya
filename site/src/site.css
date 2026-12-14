@@ -61,7 +61,7 @@ p{color:var(--type);line-height:1.65}
 .brand{width:fit-content;gap:.62rem;flex:none}
 .brand img{width:2.83rem;height:auto;flex:none}
 .brand span{font-size:1.36rem;letter-spacing:-.057em;font-weight:805;line-height:1.02}
-.nav{height:100%;gap:clamp(1.25rem,2.55vw,2.8rem)}
+.nav{height:100%;gap:clamp(1rem,1.55vw,1.95rem)}
 .nav-link,.dropdown{height:100%;position:relative}
 .nav-link{font-size:.965rem;font-weight:550;letter-spacing:-.022em;white-space:nowrap;transition:color .15s}
 .nav-link[aria-current],.nav-link:hover,.drop-toggle:hover,.dropdown:has(.drop-toggle:hover) .nav-link{color:var(--action)}
@@ -160,7 +160,7 @@ footer a:not(.brand):hover{color:var(--link)}
 .service-links li,.contacts>a,.contacts>p,.company p{font-size:.953rem}
 .contacts>a,.contacts>p{display:flex;align-items:center;gap:.75rem;margin:0 0 .88rem}
 .contacts .ic{color:var(--action)}
-.credit{display:flex;justify-content:space-between;gap:1rem;align-items:center;padding-top:1.35rem;border-top:1px solid #e0ded9;color:var(--sub);font-size:.875rem}
+.credit{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;align-items:center;padding-top:1.35rem;border-top:1px solid #e0ded9;color:var(--sub);font-size:.875rem}
 .quick{display:none}
 .detail-hero{background:var(--cream);padding:1.7rem 0 4rem}
 .breadcrumbs{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap;font-size:.887rem;color:var(--sub);margin-bottom:2.05rem}
@@ -191,7 +191,7 @@ footer a:not(.brand):hover{color:var(--link)}
 }
 @media(max-width:1260px){
   :root{--wrap:90%}
-  .nav{gap:1.55rem}.nav-link{font-size:.9375rem}
+  .nav{gap:1rem}.nav-link{font-size:.9375rem}
   .hero-inner{min-height:33rem}
   .hero-copy>p{max-width:25em}
   .benefit-list span{font-size:.87rem}
@@ -208,6 +208,12 @@ footer a:not(.brand):hover{color:var(--link)}
   .service-links{grid-template-columns:1fr;gap:.55rem}
   .detail-grid .button,.hero .button{padding-inline:1.28rem}
   .how-grid,.faq-grid,.scope{gap:3rem}
+}
+@media(min-width:1081px) and (max-width:1260px){
+  .nav{gap:clamp(.86rem,1.35vw,1.06rem)}
+  .nav-link{font-size:.9rem}
+  .header-phone{padding-inline:.85rem}
+  .top-row{width:min(94%,68rem);gap:.85rem}
 }
 @media(max-width:1080px){
   :root{--bar:4.75rem;--pad:4rem}
@@ -360,6 +366,7 @@ footer a:not(.brand):hover{color:var(--link)}
   footer{padding-top:2.6rem}
   footer h2{margin-bottom:1rem}
   .credit{font-size:.82rem}
+  .credit span{width:100%}
 }
 @media(max-width:510px){
   .top-row{gap:.5rem}

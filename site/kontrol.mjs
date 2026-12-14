@@ -8,7 +8,7 @@ import {tel,whats} from './src/ortak.mjs';
 process.chdir(fileURLToPath(new URL('.',import.meta.url)));
 const read = file=>fs.readFileSync('dist/'+file,'utf8');
 const sitemap = read('sitemap.xml');
-const pages = ['',...tumHizmetler.map(s=>s.yol+'/'),'blog/',...articles.map(p=>'blog/'+p.yol+'/')];
+const pages = ['','hakkimizda/',...tumHizmetler.map(s=>s.yol+'/'),'blog/',...articles.map(p=>'blog/'+p.yol+'/')];
 for(const key of ['resim','yol','mesaj','cagri','id']) assert.equal(new Set(articles.map(p=>p[key])).size,articles.length,key);
 const names = new Set(), descs = new Set();
 let links=0,wa=0,tels=0;
@@ -30,9 +30,27 @@ for(const dir of pages) {
   descs.add(html.match(/<meta name="description" content="(.*?)"/)[1]);
   const data = JSON.parse(html.match(/<script type="application\/ld\+json">(.*?)<\/script>/)[1])['@graph'];
   assert.equal(data[0].telephone,tel.slice(4));
-  const type=dir==='blog/'?'ItemList':dir.startsWith('blog/')?'BlogPosting':dir?'Service':'OfferCatalog';
+  const aboutURL=firma.alan+'hakkimizda/';
+  for (const element of ['header','footer']){
+    const part=html.match(new RegExp('<'+element+'[^>]*>([\\s\\S]*?)</'+element+'>'))[1];
+    const href=part.match(/<a [^>]*href="([^"]+)"[^>]*>Hakkımızda<\/a>/)?.[1];
+    assert.equal(new URL(href,url).href,aboutURL,dir+' '+element);
+  }
+  const type=dir==='hakkimizda/'?'AboutPage':dir==='blog/'?'ItemList':dir.startsWith('blog/')?'BlogPosting':dir?'Service':'OfferCatalog';
   assert.ok(data.some(o=>o['@type']===type));
+  if(type==='AboutPage'){
+    const about=data.find(o=>o['@type']==='AboutPage');
+    assert.equal(about.mainEntity['@id'], data[0]['@id']);
+    assert.equal(about.url,aboutURL);
+    assert.equal(data.find(o=>o['@id']===about.breadcrumb['@id']).itemListElement.at(-1).item,aboutURL);
+    assert.ok(html.includes('property="og:image" content="'+about.image+'"'));
+    assert.ok(html.includes('href="../hakkimizda/" aria-current="page">Hakkımızda</a>'));
+    assert.equal((html.split('</header>')[0].match(/aria-current=/g)||[]).length,1);
+    assert.ok(html.includes('class="actions"') && html.includes('class="about-cover"'));
+    assert.ok(!html.includes('undefined') && !html.includes('class="journal-post"'));
+  }
   if(type==='BlogPosting'){
+    assert.ok(html.includes('href="../../hakkimizda/" rel="author"'));
     const p=articles.find(a=>dir==='blog/'+a.yol+'/');
     assert.ok(p.count>=800 && p.count<=1200,p.yol+' kelime '+p.count);
     const target='../../'+p.hedef+(p.hedef.startsWith('#')?'':'/');
@@ -75,5 +93,5 @@ assert.equal(gorseller['eskisehir-mobilya-montaji'].kaynak,'2786745121');
 assert.ok(read('index.html').includes('class="frame current"'));
 assert.ok(read('index.html').includes('data-phone="'+whats+'"'));
 for(const [,asset] of read('assets/site.css').matchAll(/url\(([^)]+)\)/g))assert.ok(fs.existsSync('dist/assets/'+asset));
-for(const file of ['site.css','site.js','marka.svg'])assert.equal(read('assets/'+file),fs.readFileSync('src/'+file,'utf8'));
+for(const file of ['site.css','site.js','marka.svg','hakkimizda.css'])assert.equal(read('assets/'+file),fs.readFileSync('src/'+file,'utf8'));
 console.log(`${pages.length} sayfa, ${links} iç bağlantı ve kaynak, ${tels} arama ve ${wa} WhatsApp bağlantısı doğrulandı.`);
