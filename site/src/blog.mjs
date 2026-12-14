@@ -40,7 +40,8 @@ import {promo} from './banner.mjs';
   if(t.startsWith('|')){
    const [top,,...rows]=t.split('\n'),cells=r=>r.slice(1,-1).split('|').map(c=>inline(c.trim()));
    const th=cells(top);
-   return `<table><thead><tr>${th.map(t=>`<th scope="col">${t}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${cells(r).map((c,i)=>`<td data-column="${th[i]}">${c}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+   const table=`<table><thead><tr>${th.map(t=>`<th scope="col">${t}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${cells(r).map((c,i)=>`<td data-column="${th[i]}">${c}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+  return p.tabloyuOzetteGizle ? `<div data-nosnippet>${table}</div>` : table;
   }
   return `<p>${inline(t)}</p>`;
  }
