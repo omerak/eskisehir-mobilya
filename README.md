@@ -1,6 +1,6 @@
 # Eskişehir Mobilya
 
-[eskisehirmobilya.com](https://eskisehirmobilya.com/) için ana sayfa, [Hakkımızda](https://eskisehirmobilya.com/hakkimizda/), 7 hizmet sayfası ve [15 yazılık montaj rehberi](https://eskisehirmobilya.com/blog/) bulunur. GitHub Pages, `main` dalındaki `docs/` klasöründen yayın yapar.
+[eskisehirmobilya.com](https://eskisehirmobilya.com/) için ana sayfa, [Hakkımızda](https://eskisehirmobilya.com/hakkimizda/), [16 hizmet bölgesi ve bölge dizini](https://eskisehirmobilya.com/hizmet-bolgelerimiz/), 7 hizmet sayfası ve [15 yazılık montaj rehberi](https://eskisehirmobilya.com/blog/) bulunur. GitHub Pages, `main` dalındaki `docs/` klasöründen yayın yapar.
 
 ## Güncelleme
 
@@ -9,6 +9,8 @@
 3. `docs/index.html` ve `docs/blog/index.html` dosyalarını yerel olarak açın. Kaynak ve yayın değişikliklerini birlikte inceleyip aynı commit'e alın.
 
 Üst menüdeki yeşil düğme WhatsApp sohbetini açar. Arama düğmeleri telefon uygulamasını açar. Google Analytics, yalnızca sitenin kendi alan adında yüklenir.
+
+Her bölgenin metni, aramada kullanılan mahalleler, öne çıkan üç hizmet, rehber ve komşu sayfalar [bolgeler.json](site/src/bolgeler.json) içindedir. İlk hizmet teklifte varsayılan seçimdir. Form, müşterinin WhatsApp üzerinden kendisinin gönderebileceği bir mesaj hazırlar.
 
 ## Yerel geliştirme
 

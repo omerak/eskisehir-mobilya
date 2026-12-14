@@ -1,0 +1,611 @@
+[
+  {
+    "ad": "Odunpazarı",
+    "slug": "odunpazari",
+    "il": "Eskişehir",
+    "mahalle": [
+      "Vişnelik",
+      "Emek"
+    ],
+    "hizmet": [
+      "sokum",
+      "dolap",
+      "yatak"
+    ],
+    "rehber": 8,
+    "yakin": [
+      "tepebasi",
+      "seyitgazi"
+    ],
+    "ornek": "Örn. İki kapılı dolap, söküm ve yeniden kurulum",
+    "aciklama": "Odunpazarı’nda gardırop ve yatak odası montajı, oda değişikliği ve taşınma için sökme takma hizmeti. İki adresi paylaşın, fiyat ve randevu alın.",
+    "giris": "Odunpazarı’nda yeni mobilyalarınızı kuruyor, taşınırken dolap ve yatak odası takımlarınızı söküp yeni evinizde yeniden monte ediyoruz. Aynı evde oda değişikliği için de gelebiliriz.",
+    "baslik": "Taşınma günü iki adresi birlikte planlayın",
+    "metin": [
+      "Vişnelik’te bir gardırop sökülüp Emek’te yeniden kurulacaksa ilk randevuyu nakliye aracının gelişine göre belirleyelim. Söküm sırasında rafları, kapakları ve bağlantı parçalarını ait oldukları gövdeye göre ayırıyoruz. Taşımayı yapacak ekibe hangi panellerin birlikte kalacağını gösterebiliyoruz.",
+      "Yeni odadaki boş duvarı ölçerken süpürgelik ve radyatörün kapladığı yeri de hesaba katın. Dolap eski evde bir duvarı tam dolduruyorsa birkaç santimetre bile yerleşimi değiştirebilir. Kurulumdan önce yeni konumu sizinle belirliyor, sonrasında kapak ve çekmeceleri kontrol ediyoruz."
+    ],
+    "fiyat": "Teklif için dolabın içini ve dışını gösteren iki fotoğrafla birlikte çıkış ve varış mahallelerini yazın. Söküm, taşıma ve yeniden kurulumdan hangilerini kimin üstleneceğini önceden netleştirelim.",
+    "sorular": [
+      [
+        "Sadece salondan yatak odasına dolap geçireceğim. Tam söküm gerekir mi?",
+        "Kapı genişliğini, koridor dönüşünü ve dolabın bağlantılarını değerlendiriyoruz. Gövde geçebiliyorsa yalnızca gerekli parçaları ayırmak yeterli olabilir."
+      ],
+      [
+        "Nakliyeci dolabı söktü, sadece kurulum yapıyor musunuz?",
+        "Evet. Parçaları ve varsa söküm öncesi fotoğrafı paylaşın. Eksik bağlantı parçası ihtimalini randevudan önce birlikte değerlendirelim."
+      ]
+    ]
+  },
+  {
+    "ad": "Tepebaşı",
+    "slug": "tepebasi",
+    "il": "Eskişehir",
+    "mahalle": [
+      "Yenibağlar",
+      "Batıkent"
+    ],
+    "hizmet": [
+      "hazir",
+      "dolap",
+      "yatak"
+    ],
+    "rehber": 7,
+    "yakin": [
+      "odunpazari",
+      "inonu"
+    ],
+    "ornek": "Örn. Bir çalışma masası, kitaplık ve karyola",
+    "aciklama": "Tepebaşı’nda öğrenci evi kurulumu, çalışma masası, kitaplık ve gardırop montajı. Yenibağlar ve Batıkent için ürün listenizle toplu teklif alın.",
+    "giris": "Tepebaşı’nda tek bir çalışma masasından öğrenci evinin tüm mobilyalarına kadar yerinde kurulum yapıyoruz. Farklı mağazalardan gelen ürünleri aynı randevuda değerlendirebiliriz.",
+    "baslik": "Küçük bir odada önce hangi mobilya kurulmalı?",
+    "metin": [
+      "Yenibağlar’da bir öğrenci odasına karyola, masa ve gardırop yerleşecekse masanın sandalyesi için gereken alanı da hesaba katın. Gardırop kapağı açıldığında masaya değmemeli. Boş odanın kapıdan çekilmiş bir fotoğrafı, büyük parçaların hangi sırayla kurulacağını belirlememize yardımcı olur.",
+      "Batıkent’te yeni bir eve yerleşirken siparişleriniz ayrı günlerde gelebilir. İlk gece kullanmanız gereken yatağı ve dolabı öncelikli olarak işaretleyin. Kalan kolileri beklemenin mi, iki ayrı randevu yapmanın mı uygun olacağını birlikte karşılaştıralım."
+    ],
+    "fiyat": "Her ürün için ayrı bir bağlantı ve adet yazın. Aynı modelden iki masanız varsa bunu belirtmeniz, teklifin ikisini de kapsamasını sağlar.",
+    "sorular": [
+      [
+        "Ev arkadaşlarımla aynı gün için toplu fiyat alabilir miyiz?",
+        "Evet. Aynı adreste kurulacak ürünleri oda oda yazabilirsiniz. Böylece toplam ücrete hangi parçaların dahil olduğunu baştan görürsünüz."
+      ],
+      [
+        "Kiralık evde duvara sabitleme gerekiyorsa ne yapmalıyım?",
+        "Ürünün kurulum talimatını ve yerleşeceği duvarı önceden paylaşın. Gereken izinleri randevudan önce ev sahibinizle görüşün. Üreticinin gerekli gördüğü sabitlemeleri birlikte planlayalım."
+      ]
+    ]
+  },
+  {
+    "ad": "Alpu",
+    "slug": "alpu",
+    "il": "Eskişehir",
+    "mahalle": [
+      "Bozan",
+      "Osmaniye"
+    ],
+    "hizmet": [
+      "mutfak",
+      "banyo",
+      "hazir"
+    ],
+    "rehber": 13,
+    "yakin": [
+      "beylikova",
+      "mahmudiye"
+    ],
+    "ornek": "Örn. Üç alt modül, iki üst dolap ve bir boy dolabı",
+    "aciklama": "Alpu’da mutfak dolabı ve hazır mobilya montajı. Bozan veya Osmaniye’de kurulacak modüllerin ölçüsünü paylaşın, kapsamı ve fiyatı öğrenin.",
+    "giris": "Alpu’da hazır mutfak, banyo dolabı ve demonte mobilya kurulumu yapıyoruz. Tek bir üst dolap eklemek ya da yeni bir mutfağın bütün modüllerini kurdurmak için randevu alabilirsiniz.",
+    "baslik": "Mevcut mutfağa yeni bir dolap eklerken",
+    "metin": [
+      "Bozan’daki evinizde buzdolabı yanına bir boy dolabı koymayı düşünüyorsanız boşluğun enini hem zemine yakın noktadan hem de üstten ölçün. Buzdolabının kapağını açınca kulpun ne kadar öne ve yana çıktığını gösteren bir fotoğraf da gönderin.",
+      "Osmaniye’de komple bir hazır mutfak kurulacaksa tek tek kapak fotoğrafları yerine yerleşim planını görmek daha faydalı olur. Köşe modülünden başlayarak kapakların ve çekmecelerin birbirine değmeden açılmasını kontrol ediyoruz. Alt ve üst sıraları dolap planına göre hizalıyoruz."
+    ],
+    "fiyat": "Planınız yoksa alt, üst ve boy dolaplarını ayrı ayrı sayın. Mevcut dolapların sökülüp sökülmeyeceğini de yazın. Tezgâh ve tesisat işlerini montaj teklifinden ayrı değerlendirelim.",
+    "sorular": [
+      [
+        "Mutfak gelmeden Alpu için fiyat sorabilir miyim?",
+        "Evet. Sipariş listenizi ve ölçülü mutfak çizimini iletirseniz ön değerlendirme yapabiliriz. Kurulum gününü teslimat durumuna göre belirleriz."
+      ],
+      [
+        "Yeni dolap eski tezgâhın altına sığar mı?",
+        "Boşluğun genişliğiyle birlikte zeminden tezgâhın altına kadar olan yüksekliği ve arkadaki boruları gösterin. Ayak ve süpürgelik paylarını ürünün teknik ölçüleriyle karşılaştıralım."
+      ]
+    ]
+  },
+  {
+    "ad": "Beylikova",
+    "slug": "beylikova",
+    "il": "Eskişehir",
+    "mahalle": [
+      "Rahmiye",
+      "Doğanoğlu"
+    ],
+    "hizmet": [
+      "yatak",
+      "dolap",
+      "hazir"
+    ],
+    "rehber": 15,
+    "yakin": [
+      "alpu",
+      "mihaliccik"
+    ],
+    "ornek": "Örn. Bazalı yatak, başlık ve iki komodin",
+    "aciklama": "Beylikova’da baza, karyola, gardırop ve yatak odası takımı montajı. Rahmiye ve Doğanoğlu için takım parçalarını belirtin, kurulum teklifi alın.",
+    "giris": "Beylikova’da karyola, baza, başlık, gardırop ve şifonyer montajı yapıyoruz. Yatak odası takımının tamamını veya yalnızca elinizdeki parçaları kurdurabilirsiniz.",
+    "baslik": "Yatak odası takımı için kutu listesini kontrol edin",
+    "metin": [
+      "Rahmiye’deki adresinize baza ve başlık birlikte gelmiş olabilir. Başka bir markadan alınmış başlık kullanacaksanız bağlantı noktalarının fotoğrafını paylaşın. Yatağın eni aynı olsa bile bağlantı aralıkları farklı olabiliyor.",
+      "Doğanoğlu’nda henüz boş bir odada kurulum yapılacaksa yatak ve dolabın yerlerini bir arada planlıyoruz. Yatağın yanından geçmek, komodini açmak ve dolabın alt çekmecesini tamamen dışarı alabilmek için gereken payları kontrol ediyoruz. Yatağı yerleştirmeden önce orta destekleri ve ayakları gözden geçiriyoruz."
+    ],
+    "fiyat": "Takım adının yanında karyola veya baza tipini, dolabın kapak sayısını, ayna ve komodin adetlerini yazın. Teklifte hangi parçaların yer aldığını karşılaştırmak kolaylaşır.",
+    "sorular": [
+      [
+        "Yatak henüz gelmedi. Karyolayı kurabilir misiniz?",
+        "Karyolanın yan kayıtları, destekleri ve diğer gerekli parçaları tam ise yatağın teslimini beklemeye gerek olmayabilir. Koli etiketlerini paylaşarak teyit edebilirsiniz."
+      ],
+      [
+        "Aynalı şifonyer de takım fiyatına giriyor mu?",
+        "Teklif istediğiniz listeye şifonyeri ve aynayı ayrı ayrı ekleyin. Aynanın mobilyaya mı duvara mı bağlandığını belirleyip kapsamı netleştirelim."
+      ]
+    ]
+  },
+  {
+    "ad": "Çifteler",
+    "slug": "cifteler",
+    "il": "Eskişehir",
+    "mahalle": [
+      "Adalar",
+      "Sakarya"
+    ],
+    "hizmet": [
+      "tv",
+      "hazir",
+      "dolap"
+    ],
+    "rehber": 14,
+    "yakin": [
+      "mahmudiye",
+      "han"
+    ],
+    "ornek": "Örn. 180 cm TV sehpası, iki raf ve yan dolap",
+    "aciklama": "Çifteler’de TV ünitesi, duvar rafı ve salon mobilyası montajı. Adalar ve Sakarya mahallelerinde kurulum için duvar görseliyle fiyat isteyin.",
+    "giris": "Çifteler’de ayaklı TV sehpası, duvara asılan modüller, vitrin ve raf kurulumları için evinize geliyoruz. Üniteyi kurmadan önce prizlerin, kabloların ve diğer salon mobilyalarının yerini değerlendiriyoruz.",
+    "baslik": "Duvarın hangi bölümünü fotoğraflamalısınız?",
+    "metin": [
+      "Adalar Mahallesi’nde yeni bir TV ünitesi kurduracaksanız fotoğrafa duvarın iki ucunu ve zemini de alın. Yakın çekimde görünmeyen bir kalorifer peteği, kapı pervazı ya da duvar çıkıntısı yan modülün yerini değiştirebilir.",
+      "Sakarya Mahallesi’nde mevcut sehpanın üzerine iki raf eklenecekse ekranın üst kenarı ile raf arasında istediğiniz boşluğu belirtin. Alıcı kutusu veya oyun konsolu kullanıyorsanız kapak kapanırken kabloların sıkışmaması için cihazın derinliğini de hesaba katıyoruz."
+    ],
+    "fiyat": "Alt modül, üst dolap, panel ve raf adedini ayrı yazın. Televizyonun kendisinin asılmasını istiyorsanız bu talebi ayrıca belirtin. Mobilya teklifinin kapsamını buna göre açıklayalım.",
+    "sorular": [
+      [
+        "TV ünitesini başka duvara taşıyabilir miyiz?",
+        "Eski ve yeni duvarın fotoğraflarını gönderin. Sökülecek parçaları, yeni yerleşimi ve montaj için gereken yüzeyi değerlendirelim."
+      ],
+      [
+        "Sadece ayaklı TV sehpası için de gelir misiniz?",
+        "Evet. Sehpanın ürün bağlantısını iletmeniz yeterli. Montaj sırasında ayakları, kapakları ve varsa çekmece raylarını kontrol ediyoruz."
+      ]
+    ]
+  },
+  {
+    "ad": "Günyüzü",
+    "slug": "gunyuzu",
+    "il": "Eskişehir",
+    "mahalle": [
+      "Kayakent",
+      "Gümüşkonak"
+    ],
+    "hizmet": [
+      "hazir",
+      "yatak",
+      "dolap"
+    ],
+    "rehber": 11,
+    "yakin": [
+      "sivrihisar",
+      "cifteler"
+    ],
+    "ornek": "Örn. Farklı mağazalardan bir şifonyer ve iki dolap",
+    "aciklama": "Günyüzü’nde internetten alınan demonte mobilyaların kurulumu. Kayakent ve Gümüşkonak için kargo ve paket durumunu paylaşın, montaj fiyatı alın.",
+    "giris": "Günyüzü’nde internetten veya mağazadan aldığınız demonte mobilyaları adresinizde kuruyoruz. Ayrı kargolarla gelen şifonyer, dolap ve karyolalar için ortak bir montaj günü belirleyebiliriz.",
+    "baslik": "Son kargo gelmeden montaj günü alınır mı?",
+    "metin": [
+      "Kayakent’te bir dolap siparişi üç paket halinde geldiyse etiketlere bakın. Örneğin dört paketten üçünün geldiğini fark ederseniz son kutunun teslim tarihini satıcıya sorun. Kutuları açmadan ürün kodu ve paket numarasını bize iletebilirsiniz.",
+      "Gümüşkonak’taki aynı adrese bir de şifonyer teslim edilecekse onun etiketlerini ayrı tutun. Dolabın bekleyen parçası şifonyerin kurulumunu etkilemeyebilir. Tamamı gelen mobilyaları önce kurmakla hepsini tek ziyarette toplamak arasındaki zaman ve maliyet farkını konuşalım."
+    ],
+    "fiyat": "Siparişin toplam sepet tutarını veya faturasını göndermeniz gerekmez. Ürün bağlantısı, adet ve elinizdeki kutu sayısı üzerinden fiyat çalışabiliriz.",
+    "sorular": [
+      [
+        "Koli ezilmişse randevuyu ertelemeli miyim?",
+        "Ambalajdaki hasarı fotoğraflayın ve satıcıyla görüşün. Hasar gören bölümün hangi ürüne ait olduğunu bildirirseniz diğer mobilyaların kurulumunu ayrıca planlayabiliriz."
+      ],
+      [
+        "İki farklı mağazanın ürünleri aynı randevuda kurulur mu?",
+        "Evet. Her modelin bağlantısını ayrı gönderin. Eksiksiz teslim edilen ürünlerin kurulum süresini ve toplam tutarı birlikte belirleyelim."
+      ]
+    ]
+  },
+  {
+    "ad": "Han",
+    "slug": "han",
+    "il": "Eskişehir",
+    "mahalle": [
+      "Yazılıkaya",
+      "Kayı"
+    ],
+    "hizmet": [
+      "hazir",
+      "mutfak",
+      "yatak"
+    ],
+    "rehber": 5,
+    "yakin": [
+      "seyitgazi",
+      "cifteler"
+    ],
+    "ornek": "Örn. Cumartesi evde olacağım, masa ve karyola kurulacak",
+    "aciklama": "Han ilçesinde mobilya montajı ve randevulu ev kurulumu. Yazılıkaya veya Kayı’daki adresiniz için evde olacağınız günle ürün listesini paylaşın.",
+    "giris": "Eskişehir’in Han ilçesinde masa, kitaplık, dolap ve yatak kurulumu yapıyoruz. Evinizde belirli bir gün bulunabilecekseniz randevuyu teslimatla birlikte planlayabilirsiniz.",
+    "baslik": "Yalnızca bir gün evde olacaksanız",
+    "metin": [
+      "Yazılıkaya’daki evinize şehir dışından gelecekseniz bize hem varış saatinizi hem de ne zaman ayrılmanız gerektiğini yazın. Bir günde kurulabilecek parçaları değerlendirirken paket sayısını, odaları ve varsa eski mobilyaların sökümünü hesaba katıyoruz.",
+      "Kayı’da teslimatı bir yakınınız karşılayacaksa kutuların hangi odaya bırakılacağını önceden belirleyin. Örneğin mutfak modülleriyle yatak odası parçalarını ayırmak, aynı renk ve ölçüdeki panellerin karışmasını önler. Kurulumu teslim alacak kişinin yerleşim kararlarını bilmesi de önemli."
+    ],
+    "fiyat": "Önceliğiniz gece kullanacağınız yatak mı, mutfaktaki depolama alanı mı? Öncelik sırasını listeye ekleyin. Uygun saat ve ücret belli olduktan sonra geliş planınızı kesinleştirebilirsiniz.",
+    "sorular": [
+      [
+        "Han için hafta sonu randevusu alabilir miyim?",
+        "Hafta sonu taleplerini de değerlendiriyoruz. Mahallenizi ve size uyan saat aralığını yazın. Günün programını kontrol edip randevuyu teyit edelim."
+      ],
+      [
+        "Evde ben olmadan bir yakınım kurulumu teslim alabilir mi?",
+        "Adreste bulunacak kişiyi önceden belirtin. Mobilyaların hangi odaya ve hangi duvara yerleşeceğini onunla da paylaşmanız yeterli."
+      ]
+    ]
+  },
+  {
+    "ad": "İnönü",
+    "slug": "inonu",
+    "il": "Eskişehir",
+    "mahalle": [
+      "Oklubalı",
+      "Yenice"
+    ],
+    "hizmet": [
+      "dolap",
+      "yatak",
+      "sokum"
+    ],
+    "rehber": 12,
+    "yakin": [
+      "tepebasi",
+      "bozuyuk"
+    ],
+    "ornek": "Örn. Sürgülü gardırop, tavan yüksekliği ve dolap ölçüsü",
+    "aciklama": "Eskişehir İnönü’de sürgülü gardırop, modüler dolap ve yatak odası montajı. Oklubalı ve Yenice’de kurulum için oda ölçülerinizi gönderin.",
+    "giris": "İnönü’de menteşeli ve sürgülü gardıropları, modüler dolap sistemlerini ve yatak odası takımlarını kuruyoruz. Tavana yakın bir model aldıysanız montaj alanını randevudan önce birlikte kontrol edebiliriz.",
+    "baslik": "Dolap odaya sığıyor, peki kurulabiliyor mu?",
+    "metin": [
+      "Oklubalı’daki odanızın duvarını ölçerken yalnızca genişliği yazmayın. Zeminden tavana yüksekliği dolabın iki ucunda da ölçün. Asma tavan, kiriş veya avize montaj sırasında panelin hareket edeceği alanı daraltabilir.",
+      "Yenice’deki odada yatak zaten kuruluysa yatak kenarıyla dolap duvarı arasındaki mesafeyi de belirtin. Bazı gövdeler yerde birleştirildikten sonra kaldırılır, bazılarında üretici dik kurulum seçeneği sunar. Sizin modelinizin kılavuzuna göre yer ihtiyacını ve iş sırasını belirliyoruz."
+    ],
+    "fiyat": "Dolabın enini, yüksekliğini, gövde sayısını ve kapak türünü iletin. İç çekmece, sepet ve aydınlatma gibi ek parçaları da listeye ekleyin ki montaj kapsamı baştan belli olsun.",
+    "sorular": [
+      [
+        "Sürgülü kapı için üstte ne kadar boşluk gerekir?",
+        "Ray ve kapak sistemine göre değişir. Ürün kodunu paylaşırsanız üreticinin o modele ait kurulum ölçülerini gözden geçirebiliriz."
+      ],
+      [
+        "Odadaki karyolayı sökmek gerekirse ne olacak?",
+        "Önce dolabın karyolayı yerinden almadan kurulup kurulamayacağına bakıyoruz. İlave sökme ve takma gerekirse işe başlamadan önce ücretini konuşuyoruz."
+      ]
+    ]
+  },
+  {
+    "ad": "Mahmudiye",
+    "slug": "mahmudiye",
+    "il": "Eskişehir",
+    "mahalle": [
+      "İsmetpaşa",
+      "Şerefiye"
+    ],
+    "hizmet": [
+      "banyo",
+      "mutfak",
+      "hazir"
+    ],
+    "rehber": 3,
+    "yakin": [
+      "cifteler",
+      "alpu"
+    ],
+    "ornek": "Örn. Lavabo altı dolabı, aynalı üst modül ve boy dolabı",
+    "aciklama": "Mahmudiye’de banyo dolabı, aynalı dolap ve mutfak modülü montajı. İsmetpaşa ve Şerefiye’de kurulum için dolap ölçüsüyle teklif isteyin.",
+    "giris": "Mahmudiye’de lavabo altı dolabı, aynalı üst modül, boy dolabı ve mutfak dolaplarının montajını yapıyoruz. Yeni mobilyanın mevcut tesisatla uyumunu değerlendirmek için önce yerleşim fotoğrafına bakıyoruz.",
+    "baslik": "Lavabo altındaki çekmeceye yer kalıyor mu?",
+    "metin": [
+      "İsmetpaşa’daki banyonuzda kapaklı bir dolap yerine çekmeceli model kullanmak istiyorsanız giderin konumunu da hesaba katın. Çekmecenin arkasındaki boşlukla boruların yeri uyuşmayabilir. Mevcut bağlantıları yerinden oynatmadan çekilmiş bir fotoğraf ve ürünün ölçü çizimi ön değerlendirme için faydalı olur.",
+      "Şerefiye’de aynalı dolapla boy dolabı yan yana gelecekse kapıların açılış yönünü beraber belirleyebiliriz. Kulp ve aynanın birbirine yaklaşacağı noktaları, banyo kapısının dönüşünü ve çamaşır makinesinin kapağını kontrol ediyoruz."
+    ],
+    "fiyat": "Eski dolap yerinde duruyorsa söküm ihtiyacını ayrıca yazın. Mobilya montajını, gerekiyorsa tesisat ve elektrik işlerini hangi sırayla yaptıracağınızı önceden ayıralım.",
+    "sorular": [
+      [
+        "Su bağlantısını montaj ekibi mi yapıyor?",
+        "Teklifimiz mobilya kurulumu içindir. Vana, musluk veya gider değişikliği gerekiyorsa bu işleri tesisat uzmanıyla ayrıca planlayın."
+      ],
+      [
+        "Yalnızca aynalı dolap için randevu veriyor musunuz?",
+        "Evet. Ürünün genişliğini, kapak sayısını ve asılacağı bölümü gösteren bir fotoğrafı paylaşın. Duvara montaj için gerekenleri değerlendirelim."
+      ]
+    ]
+  },
+  {
+    "ad": "Mihalgazi",
+    "slug": "mihalgazi",
+    "il": "Eskişehir",
+    "mahalle": [
+      "Alpagut",
+      "Sakarıılıca"
+    ],
+    "hizmet": [
+      "tv",
+      "hazir",
+      "banyo"
+    ],
+    "rehber": 14,
+    "yakin": [
+      "saricakaya",
+      "tepebasi"
+    ],
+    "ornek": "Örn. İki duvar rafı, bir kitaplık ve duvarın fotoğrafı",
+    "aciklama": "Mihalgazi’de duvar rafı, kitaplık ve TV ünitesi kurulumu. Alpagut ve Sakarıılıca için modül sayısını ve yerleşim fotoğrafını gönderin.",
+    "giris": "Mihalgazi’de kitaplık, duvar rafı ve TV ünitesi gibi parçalardan oluşan mobilyaları kuruyoruz. Birbirinden bağımsız modülleriniz varsa aralarındaki mesafeleri sizinle birlikte belirliyoruz.",
+    "baslik": "Raflarınızın yerini kullanacağınız eşyalara göre seçin",
+    "metin": [
+      "Alpagut’ta bir okuma köşesi hazırladığınızı düşünün. İki rafın arasına sığmasını istediğiniz en uzun kitabı ölçün. Raf altına masa gelecekse masa lambasının yüksekliğini de yazın. Böylece duvar üzerinde yerleşimi işaretlemeden önce ölçüleri karşılaştırabiliriz.",
+      "Sakarıılıca’da bir TV sehpasına sonradan üst dolap ekletirken mevcut ünitenin yerini korumak isteyebilirsiniz. Fotoğrafta hem sehpa hem prizler görünsün. Duvarın yapısını ve ürünün bağlantı sistemini yerinde kontrol edip uygun montaj konumunu birlikte seçiyoruz."
+    ],
+    "fiyat": "Kaç raf ve kaç kapalı modül kurulacağını belirtin. Aynı modelin duvara asılan ve zeminde duran seçenekleri varsa sipariş ettiğiniz seçeneğin bağlantısını gönderin.",
+    "sorular": [
+      [
+        "Önceden açılmış delikler yeni rafa uygun olur mu?",
+        "Yeni ürünün bağlantı aralığı, duvarın durumu ve üreticinin şartları yerinde değerlendirilir. Eski bağlantı yerlerini kullanacağımızı fotoğrafa bakarak kesinleştiremeyiz."
+      ],
+      [
+        "Kitaplığın iç raf aralığını değiştirebilir miyiz?",
+        "Ayarlanabilir raflarda mevcut seçenekleri gösterebiliriz. Taşıyıcı veya sabit parçaların yerini ürünün kurulum planına göre koruyoruz."
+      ]
+    ]
+  },
+  {
+    "ad": "Mihalıççık",
+    "slug": "mihaliccik",
+    "il": "Eskişehir",
+    "mahalle": [
+      "Yunusemre",
+      "Dinek"
+    ],
+    "hizmet": [
+      "hazir",
+      "dolap",
+      "sokum"
+    ],
+    "rehber": 2,
+    "yakin": [
+      "beylikova",
+      "sivrihisar"
+    ],
+    "ornek": "Örn. Modüler kitaplık, kapaklar, dört iç çekmece",
+    "aciklama": "Mihalıççık’ta IKEA ve diğer markaların modüler mobilya kurulumu. Yunusemre veya Dinek için ürün kodlarıyla bağımsız montaj teklifi alın.",
+    "giris": "Mihalıççık’ta IKEA ve diğer markalardan aldığınız modüler dolap, kitaplık ve çalışma masalarını kuruyoruz. Birden çok gövdeden oluşan sistemlerde ürün listenizle yerleşim planınızı karşılaştırıyoruz.",
+    "baslik": "Modül sayısını kutu sayısından ayırın",
+    "metin": [
+      "Yunusemre’deki eviniz için iki gövde, dört kapak ve üç iç çekmece sipariş ettiyseniz listeyi bu şekilde iletin. Tek bir gövde birden fazla kutuda gelebilir. Yalnızca kutu sayısıyla hazırlanan listede, ayrıca alınan ray veya çekmece gibi parçalar gözden kaçabilir.",
+      "Dinek’te mevcut kitaplığınızın yanına yeni bir modül eklenecekse eski parçanın model etiketini de paylaşın. Aynı renkteki iki seri farklı derinlikte olabilir. Eski ve yeni bölümü yan yana nasıl kullanmak istediğinizi bilmemiz, kurulumdan önce bu farkı görmemizi sağlar."
+    ],
+    "fiyat": "Mağazanın planlayıcı görseli veya ürün kodlarıyla birlikte montajı yapılacak ek aksesuarları yazın. Kişisel sipariş bilgilerinizin göründüğü ekranı paylaşmanız gerekmez.",
+    "sorular": [
+      [
+        "Mihalıççık’ta IKEA yetkili servisi olarak mı çalışıyorsunuz?",
+        "Eskişehir Mobilya bağımsız montaj hizmeti verir. Siparişinizde mağaza kurulumu olup olmadığını önce sipariş özetinden kontrol edebilirsiniz."
+      ],
+      [
+        "Kutuda kurulum şeması yoksa ne yapmalıyım?",
+        "Model adı ve ürün numarasını gönderin. Üreticinin ilgili modele ait kılavuzunu belirleyebilirsek gereken parçaları ve kurulumu değerlendirebiliriz."
+      ]
+    ]
+  },
+  {
+    "ad": "Sarıcakaya",
+    "slug": "saricakaya",
+    "il": "Eskişehir",
+    "mahalle": [
+      "Laçin",
+      "Mayıslar"
+    ],
+    "hizmet": [
+      "sokum",
+      "dolap",
+      "hazir"
+    ],
+    "rehber": 4,
+    "yakin": [
+      "mihalgazi",
+      "tepebasi"
+    ],
+    "ornek": "Örn. Gardırop aynı evde başka bir odaya alınacak",
+    "aciklama": "Sarıcakaya’da dolap sökme takma ve oda değişikliği. Laçin ve Mayıslar’da gardırobun yeni yerine uygunluğunu değerlendirip montajı planlayın.",
+    "giris": "Sarıcakaya’da dolaplarınızı aynı ev içinde başka bir odaya alırken veya tadilat sonrasında yeniden kurarken montaj desteği veriyoruz. Gardırop, portmanto ve modüler kitaplıklar için söküm planı oluşturabiliriz.",
+    "baslik": "Dolabı yeni odada hangi duvara koyacaksınız?",
+    "metin": [
+      "Laçin’de bir odayı çocuk odasına çevirmek için büyük dolabı yan odaya geçirmek istiyorsanız önce yeni duvarı ölçün. Oda kapısının açıldığında kapladığı alanı ve dolap yanında kalacak pencereyi de fotoğrafa alın. Bu ölçüler, gardırobun hangi yönde kullanılabileceğini gösterir.",
+      "Mayıslar’da boya veya zemin yenilemesi için söküm gerekiyorsa parçaların nerede bekleyeceğini önceden belirleyelim. Kapakları ve çekmeceleri bulundukları sıraya göre eşleştiriyoruz. Yeni zemin tamamlandığında yükseklik ve dengeyi yeniden kontrol ederek kurulumu bitiriyoruz."
+    ],
+    "fiyat": "Oda değişikliğinde iki odanın, farklı günlerde söküm ve kurulumda ise iş takviminin bilgisini verin. Kaç ziyaret gerekeceğini buna göre belirleyebiliriz.",
+    "sorular": [
+      [
+        "Dolap tekrar kurulduğunda kapak ayarı yapılır mı?",
+        "Evet. Gövde yeni yerine yerleştikten sonra kapak ve çekmecelerin hareketini yeniden kontrol ediyoruz. Zeminin durumuna göre ayarları yeniliyoruz."
+      ],
+      [
+        "Tadilat bitiş tarihi belli olmadan söküm yaptırabilir miyim?",
+        "Söküm için ayrı bir gün planlayabiliriz. Yeniden kurulum için oda hazır olduğunda ikinci randevuyu netleştiririz."
+      ]
+    ]
+  },
+  {
+    "ad": "Seyitgazi",
+    "slug": "seyitgazi",
+    "il": "Eskişehir",
+    "mahalle": [
+      "Kırka",
+      "Doğançayır"
+    ],
+    "hizmet": [
+      "mutfak",
+      "hazir",
+      "tv"
+    ],
+    "rehber": 13,
+    "yakin": [
+      "han",
+      "odunpazari"
+    ],
+    "ornek": "Örn. Köşeli mutfak, beş modül ve iki duvar rafı",
+    "aciklama": "Seyitgazi’de köşe mutfak, kiler dolabı ve demonte mobilya montajı. Kırka veya Doğançayır’daki kurulum için modül planıyla fiyat alın.",
+    "giris": "Seyitgazi’de köşe mutfaklar, kiler dolapları ve modüler depolama üniteleri için randevulu montaj yapıyoruz. Hazır dolaplarınızın yerleşimini kurulumdan önce mutfak planıyla karşılaştırıyoruz.",
+    "baslik": "Köşe modülünün açılacağı yönü netleştirin",
+    "metin": [
+      "Kırka’daki mutfağınız için L biçiminde bir takım aldıysanız, köşenin iki tarafını da gösteren bir fotoğraf gönderin. Sağ ve sol yönü karıştırmamak için planı fotoğrafla birlikte inceliyoruz. Yan yana iki çekmece ya da kulp aynı anda açıldığında birbirine yaklaşabilir.",
+      "Doğançayır’da kiler dolabı ekleyeceğiniz duvarda bir kapı kasası veya tesisat kutusu varsa kullanılabilir alanı ayrıca ölçün. Rafların konumunu kullanacağınız eşyalara göre konuşuyor, sabit parçalarla ayarlanabilen rafları ayırıyoruz. Teslim sırasında dar köşelerdeki kapakların hareketini birlikte kontrol ediyoruz."
+    ],
+    "fiyat": "Köşe dolabı, döner raf, tel sepet ve çekmece sayısını belirtin. İç mekanizma kurulumu gerektiren parçaları bilmek, toplam montaj süresini doğru planlamamıza yardımcı olur.",
+    "sorular": [
+      [
+        "Kırka’da sadece bir kiler dolabı kurulabilir mi?",
+        "Evet. Dolabın yüksekliğini ve modelini yazın. Birden fazla parça aynı adreste kurulacaksa hepsini tek listede paylaşabilirsiniz."
+      ],
+      [
+        "Tezgâh ölçüsü ne zaman alınmalı?",
+        "Tezgâhı yapacak ekiple ölçü zamanını görüşün. Alt modüllerin nihai konumu ve yüksekliği netleştiğinde ölçü için hazır olduğunuzu bildirebilirsiniz."
+      ]
+    ]
+  },
+  {
+    "ad": "Sivrihisar",
+    "slug": "sivrihisar",
+    "il": "Eskişehir",
+    "mahalle": [
+      "Kaymaz",
+      "Nasreddin Hoca"
+    ],
+    "hizmet": [
+      "sokum",
+      "dolap",
+      "yatak"
+    ],
+    "rehber": 9,
+    "yakin": [
+      "gunyuzu",
+      "mihaliccik"
+    ],
+    "ornek": "Örn. İkinci el altı kapılı dolap, satıcıdaki söküm dahil",
+    "aciklama": "Sivrihisar’da ikinci el mobilya sökümü, gardırop ve yatak odası kurulumu. Kaymaz ve Nasreddin Hoca için satıcı adresiyle montaj fiyatı isteyin.",
+    "giris": "Sivrihisar’da ikinci el aldığınız mobilyayı satıcının adresinde söküp taşımadan sonra evinizde yeniden kurabiliyoruz. Daha önce sökülmüş bir gardırop veya karyola için yalnızca montaj da isteyebilirsiniz.",
+    "baslik": "Satıcıyla anlaşmadan önce üç fotoğraf isteyin",
+    "metin": [
+      "Kaymaz’dan ikinci el bir gardırop alacaksanız kapakları kapalıyken ön yüzünü, açıkken iç düzenini ve varsa hasarlı bağlantı yerlerini görmeniz faydalı olur. Bu üç fotoğrafı bize gönderin. Taşıma öncesinde hangi parçaların ayrılacağını ve ek inceleme gereken noktaları konuşalım.",
+      "Yeni adres Nasreddin Hoca Mahallesi’ndeyse dolabın yerleşeceği duvarın genişliğini ve tavan yüksekliğini de ekleyin. Eski yerinde bir köşeye göre kesilmiş yan panel veya süpürgelik boşluğu, yeni duvarda farklı bir yerleşim gerektirebilir. Ölçüler uygun görünüyorsa satıcı ve nakliye ekibinin müsait olduğu saatlere göre söküm planlayalım."
+    ],
+    "fiyat": "Alış fiyatına söküm, nakliye ve kurulum tutarlarını ayrı ayrı ekleyin. Bir bağlantı parçasının değişmesi gerekiyorsa ek maliyeti işlemden önce değerlendirelim.",
+    "sorular": [
+      [
+        "Sökülmüş dolabın eski bir fotoğrafı yok. Kurulur mu?",
+        "Model etiketi, parça fotoğrafları ve mevcut bağlantı elemanlarıyla değerlendirme yapabiliriz. Eksik veya hasarlı bölümler varsa son karar parçalar incelendikten sonra verilir."
+      ],
+      [
+        "Satıcıyla aynı gün buluşmak gerekiyor mu?",
+        "Söküm için ürüne erişim sağlayacak kişinin orada olması gerekir. Kurulum farklı bir güne kalacaksa iki adresin randevusunu ayrı planlayabiliriz."
+      ]
+    ]
+  },
+  {
+    "ad": "Bilecik",
+    "slug": "bilecik",
+    "il": "Bilecik",
+    "mahalle": [
+      "Bahçelievler",
+      "Beşiktaş"
+    ],
+    "hizmet": [
+      "dolap",
+      "hazir",
+      "mutfak"
+    ],
+    "rehber": 3,
+    "yakin": [
+      "bozuyuk",
+      "inonu"
+    ],
+    "ornek": "Örn. Bilecik Merkez, antre dolabı ve ayakkabılık",
+    "aciklama": "Bilecik Merkez’de portmanto, gardırop, hazır dolap ve demonte mobilya montajı. Bahçelievler ve Beşiktaş mahallelerinde fiyat ve randevu alın.",
+    "giris": "Bilecik Merkez’de düzenli olarak yerinde mobilya montajı yapıyoruz. Portmanto, ayakkabılık, gardırop ve mutfak modüllerinizi adresinizde kuruyoruz. Bozüyük için de ayrı bir randevu sayfamız var.",
+    "baslik": "Dar bir antrede portmanto nasıl yerleştirilir?",
+    "metin": [
+      "Bahçelievler’de bir antreye portmanto kurulacaksa yalnızca boş duvarı ölçmek yeterli olmayabilir. Daire kapısını tamamen açtığınızda kolunun duvara ne kadar yaklaştığını ve varsa sigorta kutusunun yerini gösteren bir fotoğraf ekleyin. Askı bölümünü ve ayakkabılığı hangi tarafta kullanmak istediğinizi konuşalım.",
+      "Beşiktaş Mahallesi’nde antre dolabını ve yatak odası gardırobunu aynı gün kurduruyorsanız önce uzun panellerin odalara geçişini planlıyoruz. Girişteki dolabı daha sonra kurmak, geçiş yolunun açık kalmasını sağlar. Kapakların birbirine ve daire kapısına değmeden hareket ettiğini birlikte kontrol ediyoruz."
+    ],
+    "fiyat": "Bilecik Merkez’deki mahallenizi, dolabın genişliğini ve ayna ya da oturma modülü gibi ek parçaları yazın. Randevudan önce montaj ve varsa ulaşım dahil toplam ücreti netleştirelim.",
+    "sorular": [
+      [
+        "Bilecik’te sadece ayakkabılık montajı yaptırabilir miyim?",
+        "Evet. Tek ürünün modelini ve adresin bulunduğu mahalleyi paylaşın. Kapağın aşağı açıldığı modellerde ön tarafta gereken alanı da gözden geçirelim."
+      ],
+      [
+        "Bozüyük’teki adresim için nasıl talep oluşturabilirim?",
+        "Bölge listesinden Bozüyük’ü seçebilirsiniz. Teklif formunda doğru ilçe hazır gelir. Mahalle ve ürün bilgilerinizi ekleyerek mesajı WhatsApp’ta tamamlayabilirsiniz."
+      ]
+    ]
+  },
+  {
+    "ad": "Bozüyük",
+    "slug": "bozuyuk",
+    "il": "Bilecik",
+    "mahalle": [
+      "Kasımpaşa",
+      "4 Eylül",
+      "Yediler"
+    ],
+    "hizmet": [
+      "sokum",
+      "yatak",
+      "dolap"
+    ],
+    "rehber": 10,
+    "yakin": [
+      "bilecik",
+      "inonu"
+    ],
+    "ornek": "Örn. Eskişehir’den Bozüyük’e taşınma, iki dolap ve bir baza",
+    "aciklama": "Bozüyük’te mobilya montajı, taşınma öncesi söküm ve yeni evde kurulum. Kasımpaşa, 4 Eylül ve Yediler için randevu ve fiyat alın.",
+    "giris": "Bozüyük’te düzenli olarak yeni mobilya kurulumu ve taşınma sonrası montaj yapıyoruz. Eskişehir ile Bozüyük arasında ev taşıyorsanız söküm ve kurulum saatlerini nakliye programınızla birlikte planlayabiliriz.",
+    "baslik": "Nakliye ekibiyle montaj ekibinin işlerini ayırın",
+    "metin": [
+      "Kasımpaşa’daki evinizden taşınırken nakliye teklifinde dolapların sökülmesi yer alıyorsa yeniden kurulumun da dahil olup olmadığını sorun. Yalnızca yeni evde montaj gerekiyorsa bize eski yerleşimin bir fotoğrafını ve mobilya listesini iletin. Aynı işi iki ayrı ekibe vermemiş olursunuz.",
+      "4 Eylül veya Yediler’de yeni eve eşyalar indikten sonra yatak odasının ilk gece hazır olmasını isteyebilirsiniz. Karyola destekleri, baza ayakları ve başlık bağlantılarının hangi pakette olduğunu nakliye ekibine sorun. Dolap panellerini odada kurulum için boşluk kalacak şekilde yerleştirmelerini isteyin."
+    ],
+    "fiyat": "İki adresin ilçesini, nakliye aracının tahmini varışını ve hangi parçaların sökülmüş geleceğini yazın. Söküm ile kurulumu ayrı kalemlerde değerlendirip uygun randevu saatini paylaşalım.",
+    "sorular": [
+      [
+        "Eskişehir’de söküm, Bozüyük’te montaj için tek talep yeterli mi?",
+        "Evet. Formdaki ürün notuna iki mahalleyi ve taşınma tarihini ekleyin. Her iki adreste yapılacak işi konuşup randevuları ayrı saatlere yerleştirelim."
+      ],
+      [
+        "Yatak odası kurulumu nakliye aracı gelmeden başlayabilir mi?",
+        "Mobilyalar önceden eve bırakıldıysa başlayabiliriz. Araçla birlikte gelecek parçalar için indirme ve odaya teslim sonrasını planlamak daha sağlıklı olur."
+      ]
+    ]
+  }
+]

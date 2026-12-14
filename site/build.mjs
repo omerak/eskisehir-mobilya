@@ -1,3 +1,4 @@
+import {regions,regionPath,regionRoot,areaIndex,areaDetail,areaSpec} from './src/bolgeler.mjs';
 import {articles, article, index, selection, blogSpec} from './src/blog.mjs';
 import {about, aboutSpec} from './src/hakkimizda.mjs';
 import {readFileSync,mkdirSync,writeFileSync,copyFileSync,cpSync} from 'node:fs';
@@ -16,7 +17,7 @@ const features=[
 const hero = `
   <section class="hero" aria-labelledby="ana-baslik">
     <div class="photos" id="kareler">
-      ${slides.map((file,i)=>`<div class="frame${i===0?' current':''}" ${i?'aria-hidden="true"':''}>${image(file,'','(max-width: 760px) 100vw, 85vw',i===0)}</div>`).join('')}
+      ${slides.map((file,i)=>`<div class="frame${i===0?' current':''}" ${i?'aria-hidden="true" hidden':''}>${image(file,'','(max-width: 760px) 100vw, 85vw',i===0)}</div>`).join('')}
     </div>
     <div class="wrap hero-inner">
       <div class="hero-copy">
@@ -68,6 +69,7 @@ const processBlock=`
         <p class="overline">Randevu ve montaj</p>
         <h2>Nasıl çalışıyoruz?</h2>
         <ol class="steps">${steps.map(([a,b],i)=>`<li><span aria-hidden="true">${i+1}</span><div><h3>${a}</h3><p>${b}</p></div></li>`).join('')}</ol>
+        <a class="steps-areas" href="${regionRoot}">${icon('MapPin',20)}Hizmet bölgelerimizi görün ${icon('ChevronRight',18)}</a>
       </div>
       <div class="quote" id="fiyat">
         <h3>Montaj fiyatı alın</h3>
@@ -103,7 +105,7 @@ function detail(s){
         </nav>
         <div class="detail-grid">
           <div>
-            <p class="location">${icon('MapPin',19)}Eskişehir ve tüm ilçeleri</p>
+            <p class="location">${icon('MapPin',19)}Eskişehir, Bilecik ve Bozüyük</p>
             <h1>${s.ad}</h1><p class="lead">${s.giris}</p>
             ${actions(s)}
           </div>
@@ -140,11 +142,17 @@ function detail(s){
 
 mkdirSync('dist/assets',{recursive:true});
 cpSync('src/assets','dist/assets',{recursive:true});
-for (const filename of ['marka.svg','site.css','site.js','hakkimizda.css']) copyFileSync('src/'+filename,'dist/assets/'+filename);
+for (const filename of ['marka.svg','site.css','site.js','hakkimizda.css','bolgeler.css']) copyFileSync('src/'+filename,'dist/assets/'+filename);
 write('assets/blog.css',readFileSync('src/blog.css','utf8')+'\n'+readFileSync('src/banner.css','utf8'));
 write('index.html',page(hero+services+processBlock+selection()+faq(sorular)));
 mkdirSync('dist/hakkimizda',{recursive:true});
 write('hakkimizda/index.html',page(about(),null,aboutSpec));
+mkdirSync('dist/'+regionRoot,{recursive:true});
+write(regionRoot+'index.html', page(areaIndex(),null,areaSpec()));
+for (const r of regions){
+  mkdirSync('dist/'+regionPath(r),{recursive:true});
+  write(regionPath(r)+'index.html', page(areaDetail(r),null,areaSpec(r)));
+}
 mkdirSync('dist/blog',{recursive:true});
 write('blog/index.html',page(index(),null,blogSpec()));
 for (const p of articles){
@@ -156,7 +164,7 @@ for (const service of tumHizmetler){
   write(service.yol+'/index.html',page(detail(service),service));
 }
 write('robots.txt','User-agent: *\nAllow: /\n\nSitemap: '+firma.alan+'sitemap.xml\n');
-const routes=['','hakkimizda/',...tumHizmetler.map(h=>h.yol+'/'),'blog/',...articles.map(p=>'blog/'+p.yol+'/')];
+const routes=['','hakkimizda/',regionRoot,...regions.map(regionPath),...tumHizmetler.map(h=>h.yol+'/'),'blog/',...articles.map(p=>'blog/'+p.yol+'/')];
 write('sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${routes.map(p=>`  <url><loc>${firma.alan+p}</loc></url>`).join('\n')}

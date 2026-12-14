@@ -153,7 +153,7 @@ export const hazir = {
 export const tumHizmetler = [...hizmetler, hazir];
 export const sorular = [
   ['Mobilya montaj fiyatı nasıl belirleniyor?', 'Mobilyanın modeli, parça sayısı, montaj süresi ve duvara sabitleme ihtiyacı fiyatı etkiler. Ürün bağlantısını veya fotoğrafını ve mahallenizi WhatsApp’tan gönderin. Ücretsiz ön fiyat veriyor, randevudan önce kapsamı ve toplam ücreti netleştiriyoruz.'],
-  ['Eskişehir’in hangi ilçelerine geliyorsunuz?', 'Tepebaşı ve Odunpazarı başta olmak üzere Eskişehir’in tüm ilçelerine hizmet veriyoruz. Merkez dışındaki adresler için ilçenizi ve mahallenizi yazın, ulaşım ve randevu planını birlikte belirleyelim.'],
+  ['Hangi bölgelere geliyorsunuz?', 'Odunpazarı ve Tepebaşı dahil Eskişehir’in 14 ilçesinde, Bilecik Merkez’de ve Bozüyük’te düzenli olarak montaj yapıyoruz. İlçe ve mahallenizi yazın, randevuyu birlikte planlayalım.'],
   ['IKEA, Koçtaş ve Bauhaus ürünlerini kuruyor musunuz?', 'Evet. Bu mağazalardan ve diğer markalardan aldığınız demonte mobilyaları ürünün montaj şemasına göre kuruyoruz. Eskişehir Mobilya bağımsız montaj hizmeti verir.'],
   ['Aynı gün montaj için randevu alabilir miyim?', 'O günkü programımıza ve adresinize göre uygun saati kontrol edebiliriz. Ürün teslim edildiyse doğrudan arayarak en yakın randevuyu sorabilirsiniz.'],
   ['Montajdan önce ne hazırlamalıyım?', 'Paketlerin tamamının geldiğini kontrol edin ve mobilyanın kurulacağı alanda yer açın. Kutuları önceden açmanız gerekmez. Varsa kurulum şemasını ve ürünle gelen parçaları bir arada tutun.'],

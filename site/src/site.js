@@ -67,6 +67,7 @@
       indicators[index].classList.remove('selected');
       index = (index + delta + frames.length) % frames.length;
       const frame = frames[index];
+      frame.hidden = false;
       frame.classList.add('current');
       frame.removeAttribute('aria-hidden');
       indicators[index].classList.add('selected');
@@ -84,17 +85,54 @@
     }, {passive:true});
   }
 
+  const search = $('#bolge-ara');
+  if (search) {
+    const normalize = text => text.toLocaleLowerCase('tr-TR').normalize('NFD')
+      .replace(/[\u0300-\u036f]/g,'').replaceAll('ı','i').replace(/[^a-z0-9]+/g, ' ').trim();
+    const rows = $$('#bolge-listesi li').map(el=>[el,normalize(el.dataset.keywords)]);
+    const empty = $('#bolge-bulunamadi');
+    function filterAreas() {
+      const terms = normalize(search.value).split(' ').filter(word=>!['mahallesi','mah','mh','ilcesi'].includes(word));
+      let count = 0;
+      for (const [row,keywords] of rows) {
+        row.hidden = !terms.every(word => keywords.includes(word));
+        if (!row.hidden) count++;
+      }
+      $('#bolge-sayisi').textContent = count+' bölge';
+      empty.hidden = count !== 0;
+    }
+    search.addEventListener('input',filterAreas);
+    $('button',empty).addEventListener('click',()=>{
+      search.value = '';
+      filterAreas();
+      search.focus();
+    });
+    $('.area-finder').hidden = false;
+    filterAreas();
+  }
+
   const form = $('#teklif');
   if (form) {
     form.hidden = false;
+    $$('[data-offer]').forEach(button=>{
+      button.hidden = false;
+      button.addEventListener('click',()=>{
+        const product = $('#urun',form);
+        product.value = button.dataset.offer;
+        $('#fiyat').scrollIntoView({block:'start'});
+        product.focus({preventScroll:true});
+      });
+    });
     form.addEventListener('submit',e=>{
       e.preventDefault();
       const fields = new FormData(form);
       const service = fields.get('urun');
+      const region = fields.get('bolge');
       const place = fields.get('mahalle').trim();
       const model = fields.get('detay').trim();
       const lines = ['Merhaba, '+(service==='Diğer mobilyalar'?'mobilya montajı':service.toLocaleLowerCase('tr'))+' için fiyat almak istiyorum.'];
-      if(place) lines.push('İlçe / mahalle: '+place);
+      if(region) lines.push('Bölge: '+region);
+      if(place) lines.push((region?'Mahalle: ':'İlçe / mahalle: ')+place);
       if(model) lines.push('Ürün: '+model);
       const url = form.dataset.phone+'?text='+encodeURIComponent(lines.join('\n'));
       window.open(url,'_blank','noopener,noreferrer');
@@ -114,12 +152,14 @@
   const quick = $('.quick');
   const sections = $$('.nav-link[data-section]').map(a=>[a,$('#'+a.dataset.section)]).filter(([,s])=>s);
   const home = document.body.classList.contains('home');
-  const end = $('footer'), cta = $('.actions') || $('.journal-intro') || $('.list-heading');
+  const end = $('footer'), cta = $('.actions') || $('.journal-intro') || $('.list-heading') || $('.region-title') || $('main h1');
   let queued = false;
   function update() {
     queued = false;
     const last = end.getBoundingClientRect().top < innerHeight*.72 || Math.ceil(scrollY+innerHeight)>=document.documentElement.scrollHeight-2;
-    quick.hidden = !(cta.getBoundingClientRect().bottom < 40 && !last);
+    const quote = form?.getBoundingClientRect();
+    const inForm = quote && quote.top < innerHeight - 20 && quote.bottom > 0;
+    quick.hidden = !(cta.getBoundingClientRect().bottom < 40 && !last && !inForm);
     if(!home) return;
     let section = 'anasayfa';
     for (const [a, s] of sections) {

@@ -33,7 +33,7 @@ function brand(prefix) {
 }
 function header(prefix,view) {
   const about = view?.kind === 'about';
-  const blog = view && !about;
+  const blog = view && !view.kind;
   return `<a class="skip" href="#icerik">İçeriğe geç</a>
   <header class="topbar">
     <div class="wrap top-row">
@@ -47,13 +47,13 @@ function header(prefix,view) {
           <div class="subnav" id="service-menu" hidden>${tumHizmetler.map(s=>`<a href="${prefix}${s.yol}/">${s.ad}</a>`).join('')}</div>
         </div>
         <a class="nav-link" data-section="surec" href="${prefix}#surec">Nasıl Çalışıyoruz?</a>
-        <a class="nav-link" data-section="sorular" href="${view&&!view.post?prefix:''}#sorular">Sık Sorulanlar</a>
+        <a class="nav-link" data-section="sorular" href="${view&&!view.post&&view.kind!=='area'?prefix:''}#sorular">Sık Sorulanlar</a>
         <a class="nav-link" href="${prefix}blog/" ${blog?'aria-current="page"':''}>Blog</a>
         <a class="nav-link" data-section="iletisim" href="#iletisim">İletişim</a>
-        <a class="button primary mob-only" href="${whats}" ${dis}>${icon('WhatsApp',22)}WhatsApp’tan Fiyat Al</a>
+        <a class="button primary mob-only" href="${view?.whatsapp || whats}" ${dis}>${icon('WhatsApp',22)}WhatsApp’tan Fiyat Al</a>
       </nav>
       <div class="header-contact">
-        <a class="header-phone" href="${whats}" ${dis} aria-label="${firma.telefon} numarasına WhatsApp’tan yaz" title="WhatsApp’tan yaz">${icon('WhatsApp',21)}<span>${firma.telefon}</span></a>
+        <a class="header-phone" href="${view?.whatsapp || whats}" ${dis} aria-label="${firma.telefon} numarasına WhatsApp’tan yaz" title="WhatsApp’tan yaz">${icon('WhatsApp',21)}<span>${firma.telefon}</span></a>
         <button type="button" class="nav-toggle" aria-label="Menüyü aç" aria-expanded="false" aria-controls="main-nav">${icon('Menu',26)}${icon('X',26)}</button>
       </div>
     </div>
@@ -83,13 +83,14 @@ export function cards(list,prefix=''){
     <p>${s.ozet}</p>
   </a>`).join('\n')}</div>`
 }
-function footer(prefix,s){
+function footer(prefix,s,chat){
   return `<footer id="iletisim">
     <div class="wrap">
       <div class="footer-grid">
         <div class="company">
           ${brand(prefix)}
-          <p>Eskişehir merkez ve tüm ilçelerinde yerinde mobilya montajı.</p>
+          <p>Eskişehir’in 14 ilçesinde, Bilecik Merkez’de ve Bozüyük’te yerinde mobilya montajı.</p>
+          <a class="footer-areas" href="${prefix}hizmet-bolgelerimiz/">${icon('MapPin',21)}Hizmet Bölgelerimiz</a>
           <a class="instagram" href="${firma.instagram}" ${dis}>${icon('Instagram',22)}@eskisehir_mobilyaa</a>
         </div>
         <div>
@@ -99,7 +100,7 @@ function footer(prefix,s){
         <div class="contacts">
           <h2>İletişim</h2>
           <a href="${tel}">${icon('Phone',19)}${firma.telefon}</a>
-          <a href="${whats}" ${dis}>${icon('WhatsApp',22)}WhatsApp’tan yazın</a>
+          <a href="${chat || whats}" ${dis}>${icon('WhatsApp',22)}WhatsApp’tan yazın</a>
           <p>${icon('Clock',20)}Her gün ${firma.saat.join(' – ')}</p>
         </div>
       </div>
@@ -108,12 +109,15 @@ function footer(prefix,s){
   </footer>
   <aside class="quick" hidden aria-label="Hızlı iletişim">
     <a class="button secondary" href="${tel}">${icon('Phone',19)}Ara</a>
-    <a class="button primary" href="${fiyat(s?.ad)}" ${dis}>${icon('WhatsApp',21)}WhatsApp’tan Fiyat Al</a>
+    <a class="button primary" href="${chat || fiyat(s?.ad)}" ${dis}>${icon('WhatsApp',21)}WhatsApp’tan Fiyat Al</a>
   </aside>`;
 }
 
 const site = firma.alan;
-const area = {'@type':'AdministrativeArea', name:'Eskişehir',containedInPlace:{'@type':'Country',name:'Türkiye'}};
+const province = name=>({'@type':'AdministrativeArea',name,containedInPlace:{'@type':'Country',name:'Türkiye'}});
+const area = [province('Eskişehir'), ...['Bilecik Merkez','Bozüyük'].map(name=>({
+  '@type':'AdministrativeArea',name,containedInPlace:province('Bilecik')
+}))];
 const org = {'@type':'HomeAndConstructionBusiness','@id':site+'#isletme',name:firma.ad,url:site,telephone:'+'+num,
   logo:site+'assets/marka.svg',image:site+'assets/images/eskisehir-mobilya-montaji.jpg',
   areaServed:area, sameAs:[firma.instagram],
@@ -136,7 +140,7 @@ export function page(content,s=null,view=null) {
   const {url,desc,title}=spec;
   const graph=view?[org,...spec.graph]:spec.graph;
   const social=view?view.social:s?site+'assets/images/'+s.resim+'-1280.webp':site+'assets/images/eskisehir-mobilya-montaji.jpg';
-  const pageClass=view?.kind==='about'?'about':view?(view.post?'journal-post':'journal-index'):s?'detail':'home';
+  const pageClass=view?.kind || (view?(view.post?'journal-post':'journal-index'):s?'detail':'home');
   return `<!doctype html>
 <html lang="tr">
 <head>
@@ -149,7 +153,7 @@ export function page(content,s=null,view=null) {
   <link rel="canonical" href="${url}">
   <link rel="icon" href="${prefix}assets/marka.svg" type="image/svg+xml">
   <link rel="preload" href="${prefix}assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="${prefix}assets/fonts/inter-latin-ext-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="${prefix}assets/fonts/inter-tr-wght.woff2" as="font" type="font/woff2" crossorigin>
   <meta property="og:site_name" content="${firma.ad}">
   <meta property="og:type" content="${view?.post?'article':'website'}">
   ${view?.post?'<meta property="article:published_time" content="'+view.stamp+'">':''}
@@ -160,9 +164,8 @@ export function page(content,s=null,view=null) {
   <meta property="og:image" content="${social}">
   <meta property="og:image:alt" content="${html(view?.alt||gorseller[s?.resim||'eskisehir-mobilya-montaji'].alt)}">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="${prefix}assets/site.css">
-  <link rel="stylesheet" href="${prefix}assets/blog.css">
-  ${pageClass==='about'?'<link rel="stylesheet" href="'+prefix+'assets/hakkimizda.css">':''}
+  <link rel="stylesheet" href="${prefix}assets/site.css?v=20261214b">
+  <link rel="stylesheet" href="${prefix}assets/${pageClass==='about'?'hakkimizda':['area','areas'].includes(pageClass)?'bolgeler':'blog'}.css">
   <script>
     if (location.hostname === "${new URL(site).hostname}") {
       const tag = document.createElement('script');
@@ -176,12 +179,12 @@ export function page(content,s=null,view=null) {
     }
   </script>
   <script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org','@graph':graph})}</script>
-  <script defer src="${prefix}assets/site.js"></script>
+  <script defer src="${prefix}assets/site.js?v=20261214b"></script>
 </head>
 <body id="anasayfa" class="${pageClass}">
   ${header(prefix,view)}
   <main id="icerik">${content}</main>
-  ${footer(prefix,view?.service||s)}
+  ${footer(prefix,view?.service||s,view?.whatsapp)}
 </body>
 </html>\n`.replace(/[ \t]+$/gm, '');
 }

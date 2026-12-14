@@ -76,9 +76,9 @@ export function about() {
 
   <section class="wrap about-contact" aria-labelledby="bolge">
     <div>
-      <p class="location">${icon('MapPin',18)}Hizmet bölgemiz</p>
-      <h2 id="bolge">Eskişehir’de mobilya montajı</h2>
-      <p>Tepebaşı ve Odunpazarı başta olmak üzere Eskişehir’in tüm ilçelerinde <a href="../hazir-mobilya-montaji/">hazır mobilya montajı</a> yapıyoruz. Taşınıyorsanız <a href="../mobilya-sokme-takma/">mobilyalarınızı söküp yeni adresinizde kuruyoruz</a>.</p>
+      <p class="location">${icon('MapPin',18)}Hizmet bölgelerimiz</p>
+      <h2 id="bolge">Eskişehir ve Bilecik’te mobilya montajı</h2>
+      <p>Eskişehir’in <a href="../hizmet-bolgelerimiz/">14 ilçesinde</a>, <a href="../hizmet-bolgelerimiz/bilecik-mobilya-montaji/">Bilecik Merkez’de</a> ve <a href="../hizmet-bolgelerimiz/bozuyuk-mobilya-montaji/">Bozüyük’te</a> düzenli olarak <a href="../hazir-mobilya-montaji/">hazır mobilya montajı</a> yapıyoruz. Taşınıyorsanız <a href="../mobilya-sokme-takma/">mobilyalarınızı söküp yeni adresinizde kuruyoruz</a>.</p>
       <p>WhatsApp’tan mahallenizi yazıp mobilyanızın fotoğrafını veya ürün bağlantısını gönderin. Fiyatı ve randevu saatini birlikte netleştirelim.</p>
     </div>
     <div class="about-buttons">
