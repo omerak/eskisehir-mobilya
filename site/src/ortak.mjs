@@ -171,7 +171,9 @@ export function page(content,s=null,view=null) {
   <link rel="stylesheet" href="${prefix}assets/site.css?v=20261214c">
   <link rel="stylesheet" href="${prefix}assets/${pageClass==='about'?'hakkimizda':['area','areas'].includes(pageClass)?'bolgeler':'blog'}.css?v=20261214c">
   <script>
-    if (location.hostname === "${new URL(site).hostname}") {
+    if (location.protocol === 'http:' && location.hostname === "${new URL(site).hostname}") {
+      location.replace("${url}" + location.search + location.hash);
+    } else if (location.hostname === "${new URL(site).hostname}") {
       const tag = document.createElement('script');
       tag.async = true;
       tag.src = 'https://www.googletagmanager.com/gtag/js?id=G-3ESFJHDD8D';

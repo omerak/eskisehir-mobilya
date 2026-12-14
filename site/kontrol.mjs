@@ -40,6 +40,7 @@ for(const dir of pages) {
   assert.ok(headerLink[0].includes('aria-label="') && headerLink[0].includes('WhatsApp’tan yaz') && headerLink[0].includes('rel="noopener noreferrer"'),dir);
   assert.ok(html.includes('href="'+tel+'"'),dir);
   assert.ok(html.includes('gtag/js?id=G-3ESFJHDD8D'),dir);
+  assert.ok(html.includes('location.replace("'+url+'" + location.search + location.hash)'),dir);
   assert.ok(sitemap.includes('<loc>'+url+'</loc>'),url);
   assert.ok(html.includes('rel="canonical" href="'+url+'"'),url);
   names.add(html.match(/<title>(.*?)<\/title>/)[1]);
