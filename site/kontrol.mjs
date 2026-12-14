@@ -59,6 +59,10 @@ for(const dir of pages) {
   assert.ok(!html.includes('undefined'),dir);
   if(dir===regionRoot){
     const list=data.find(n=>n['@type']==='ItemList');
+    assert.ok(html.includes('data-section="sorular" href="#sorular"'));
+    assert.ok(html.indexOf('id="sorular"')>html.indexOf('id="bolge-listesi"'));
+    assert.equal((html.match(/<details name="sss"/g)||[]).length,6);
+    assert.equal((html.match(/<details name="sss" open>/g)||[]).length,1);
     assert.equal(list.numberOfItems,regions.length);
     assert.deepEqual(list.itemListElement.map(item=>item.item),regions.map(r=>firma.alan+regionPath(r)));
     for(const r of regions)assert.ok(html.includes('href="'+r.slug+'-mobilya-montaji/"'));

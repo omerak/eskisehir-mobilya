@@ -1,7 +1,7 @@
 import {readFileSync} from 'node:fs';
 import {firma, gorseller, tumHizmetler} from './icerik.mjs';
 import {articles} from './blog.mjs';
-import {icon, image, picture, html, dis, whats, tel} from './ortak.mjs';
+import {icon, image, picture, html, dis, whats, tel, faq} from './ortak.mjs';
 
 export const regions=JSON.parse(readFileSync(new URL('./bolgeler.json',import.meta.url),'utf8'));
 export const regionRoot='hizmet-bolgelerimiz/';
@@ -48,16 +48,45 @@ function crumbs(r){
   </nav>`;
 }
 
+const areaQuestions = [
+  ['Mahallemi listede bulamazsam ne yapmalıyım?',
+    'Aramada her ilçeden birkaç örnek mahalle yer alıyor. İlçenizi seçip teklif formundaki “Mahalle” alanına mahallenizin adını yazabilirsiniz. Eskişehir’in 14 ilçesine de geliyoruz.'],
+  ['Bilecik ve Bozüyük’e düzenli geliyor musunuz?',
+    'Evet, Bilecik Merkez’de ve Bozüyük’te düzenli olarak mobilya montajı yapıyoruz. Bölgenizi seçip mahallenizi ve size uygun günü yazın. Randevu saatini birlikte belirleyelim.'],
+  ['İlçe merkezinin dışındaki adresler için yol ücreti var mı?',
+    'Ulaşım masrafı adrese göre değişebilir. İlçenizi ve mahallenizi paylaştığınızda varsa yol ücretini de hesaba katarak randevudan önce toplam fiyatı bildiriyoruz.'],
+  ['Montaj fiyatı almak için hangi bilgileri göndermeliyim?',
+    'Mahallenizi, kurulacak mobilyaların türünü ve adedini yazın. WhatsApp mesajına ürün bağlantısını veya fotoğrafını ekleyebilirsiniz. Gardırop için kapak sayısı, mutfak dolabı için modül sayısı da fiyatı belirlememize yardımcı olur.'],
+  ['Bugün teslim edilen mobilyamı aynı gün kurabilir misiniz?',
+    'Aynı gün kurulum, adresinize ve ekibimizin o günkü programına bağlı. Paketlerinizin tamamı geldiyse bizi arayıp bölgeniz için en yakın boş saati öğrenebilirsiniz.'],
+  ['Mobilyamı bir ilçede söküp başka bir ilçede kuruyor musunuz?',
+    'Evet. Örneğin Tepebaşı’ndaki gardırobunuzu söküp taşınma sonrasında Odunpazarı’ndaki evinizde yeniden kurabiliriz. İki mahallenin adını ve nakliye saatini paylaşırsanız söküm ve kurulum için ayrı saatler planlayabiliriz.']
+];
+
 export function areaIndex(){
+  const chat=whats+'?text='+encodeURIComponent('Merhaba, adresimde mobilya montajı için bilgi almak istiyorum.');
   return `<section class="regions-index"><div class="wrap">
     ${crumbs(null)}
+    <svg class="region-routes" viewBox="0 0 1280 200" fill="none" aria-hidden="true" focusable="false">
+      <g stroke="currentColor" stroke-width="2.5" stroke-dasharray="5 9" stroke-linecap="round">
+        <path d="M-60 159C26 158 29 65 103 82S167 197 275 139"/>
+        <path d="M1010 112C1100 162 1106 42 1197 62S1264 157 1340 146"/>
+      </g>
+      <g stroke="white" stroke-width="4" fill="currentColor">
+        <circle cx="103" cy="82" r="8"/><circle cx="1197" cy="62" r="8"/>
+      </g>
+      <g fill="currentColor" fill-rule="evenodd">
+        <path d="M275 139s-21-20-21-35a21 21 0 1 1 42 0c0 15-21 35-21 35Zm0-43a8 8 0 1 0 0 16 8 8 0 1 0 0-16Z"/>
+        <path d="M1010 112s-21-20-21-35a21 21 0 1 1 42 0c0 15-21 35-21 35Zm0-43a8 8 0 1 0 0 16 8 8 0 1 0 0-16Z"/>
+      </g>
+    </svg>
     <div class="region-title">
       <h1>Hizmet <span>Bölgelerimiz</span></h1>
       <p>Eskişehir’in 14 ilçesinde, Bilecik Merkez’de ve Bozüyük’te mobilyalarınızı adresinizde kuruyoruz.</p>
     </div>
     <div class="area-finder" hidden>
       <label for="bolge-ara" class="sr-only">İlçe veya mahalle ara</label>
-      <div>${icon('MapPin',21)}<input type="search" placeholder="İlçe veya mahalle ara" id="bolge-ara" autocomplete="off" aria-controls="bolge-listesi"></div>
+      <div>${icon('Search',22)}<input type="search" placeholder="İlçe veya mahalle ara" id="bolge-ara" autocomplete="off" aria-controls="bolge-listesi"></div>
       <span role="status" id="bolge-sayisi">${regions.length} bölge</span>
     </div>
     <ul class="area-grid" id="bolge-listesi">${regions.map(r=>`
@@ -73,11 +102,7 @@ export function areaIndex(){
       <button type="button">Tüm bölgeleri göster</button>
     </div>
   </div></section>
-  <section class="wrap section area-help">
-    <div><h2>Mahalleniz listede yok mu?</h2>
-    <p>Her ilçeden örnek mahalleler ekledik. İlçenizi seçebilir veya mahallenizi ve ürün fotoğrafını WhatsApp’tan bize gönderebilirsiniz.</p></div>
-    <a class="button primary" href="${whats}?text=${encodeURIComponent('Merhaba, adresimde mobilya montajı için bilgi almak istiyorum.')}" ${dis}>${icon('WhatsApp',22)}WhatsApp’tan Sor</a>
-  </section>`;
+  ${faq(areaQuestions,null,chat)}`;
 }
 
 function quote(r,featured){
@@ -134,7 +159,7 @@ export function areaDetail(r){
           <a class="button secondary" href="#fiyat">Teklif formu ${icon('ChevronDown',18)}</a>
         </div>
       </div>
-      ${picture(src+'-500.webp',`<img class="place-hero" width="1000" height="500" src="${src}-1000.webp" srcset="${src}-500.webp 500w, ${src}-1000.webp 1000w" sizes="(max-width:820px) 90vw, (max-width:1480px) 41vw, 616px" style="object-position:${a.odak} 50%" alt="${html(a.alt)}" fetchpriority="high" loading="eager">`)}
+      ${picture(src+'-500.webp',`<img class="place-hero" width="1000" height="500" src="${src}-1000.webp" srcset="${src}-500.webp 500w, ${src}-1000.webp 1000w" sizes="(max-width:767px) 90vw, (max-width:1260px) 43vw, (max-width:1480px) 41vw, 600px" style="object-position:${a.odak} 50%" alt="${html(a.alt)}" fetchpriority="high" loading="eager">`)}
     </div>
   </div></section>
   <div class="wrap section area-main">

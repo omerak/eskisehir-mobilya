@@ -28,6 +28,8 @@ button,summary,select{cursor:pointer}
 button{border:0;padding:0;background:none}
 button,a,summary{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
 picture{display:contents}
+/* Kaynak seçimi için kullanılan eleman, fotoğrafın yanındaki sütunu kaplamasın. */
+picture>source{display:none}
 img{display:block;width:100%;height:auto}
 [hidden],.mob-only,.nav-toggle{display:none!important}
 /* Sayfa çizildiğinde filtre ve form için yer ayır. Betiksiz gezinmede gizli kalsın. */

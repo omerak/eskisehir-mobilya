@@ -38,6 +38,7 @@ function brand(prefix) {
 function header(prefix,view) {
   const about = view?.kind === 'about';
   const blog = view && !view.kind;
+  const faqPrefix = about || (blog && !view.post) ? prefix : '';
   return `<a class="skip" href="#icerik">İçeriğe geç</a>
   <header class="topbar">
     <div class="wrap top-row">
@@ -51,7 +52,7 @@ function header(prefix,view) {
           <div class="subnav" id="service-menu" hidden>${tumHizmetler.map(s=>`<a href="${prefix}${s.yol}/">${s.ad}</a>`).join('')}</div>
         </div>
         <a class="nav-link" data-section="surec" href="${prefix}#surec">Nasıl Çalışıyoruz?</a>
-        <a class="nav-link" data-section="sorular" href="${view&&!view.post&&view.kind!=='area'?prefix:''}#sorular">Sık Sorulanlar</a>
+        <a class="nav-link" data-section="sorular" href="${faqPrefix}#sorular">Sık Sorulanlar</a>
         <a class="nav-link" href="${prefix}blog/" ${blog?'aria-current="page"':''}>Blog</a>
         <a class="nav-link" data-section="iletisim" href="#iletisim">İletişim</a>
         <a class="button primary mob-only" href="${view?.whatsapp || whats}" ${dis}>${icon('WhatsApp',22)}WhatsApp’tan Fiyat Al</a>
@@ -65,14 +66,14 @@ function header(prefix,view) {
   <div class="scrim" hidden></div>`;
 }
 
-export function faq(list,s=null) {
+export function faq(list,s=null,chat=fiyat(s?.ad)) {
   return `<section class="faq section" id="sorular">
     <div class="wrap faq-grid">
       <div class="faq-intro">
         <p class="overline">Merak ettikleriniz</p>
         <h2>Sık sorulan sorular</h2>
         <p>Başka bir sorunuz mu var?</p>
-        <a class="text-link" href="${s?fiyat(s.ad):whats}" ${dis}>${icon('WhatsApp',21)}WhatsApp’tan sorun</a>
+        <a class="text-link" href="${chat}" ${dis}>${icon('WhatsApp',21)}WhatsApp’tan sorun</a>
       </div>
       <div class="questions">
         ${list.map(([q,a],i)=>`<details name="sss" ${i===0?'open':''}><summary>${q}<span>${icon('Plus',20)}${icon('Minus',20)}</span></summary><p>${a}</p></details>`).join('\n')}
@@ -168,8 +169,8 @@ export function page(content,s=null,view=null) {
   <meta property="og:image" content="${social}">
   <meta property="og:image:alt" content="${html(view?.alt||gorseller[s?.resim||'eskisehir-mobilya-montaji'].alt)}">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="${prefix}assets/site.css?v=20261214c">
-  <link rel="stylesheet" href="${prefix}assets/${pageClass==='about'?'hakkimizda':['area','areas'].includes(pageClass)?'bolgeler':'blog'}.css?v=20261214c">
+  <link rel="stylesheet" href="${prefix}assets/site.css?v=20261214d">
+  <link rel="stylesheet" href="${prefix}assets/${pageClass==='about'?'hakkimizda':['area','areas'].includes(pageClass)?'bolgeler':'blog'}.css?v=20261214d">
   <script>
     if (location.protocol === 'http:' && location.hostname === "${new URL(site).hostname}") {
       location.replace("${url}" + location.search + location.hash);
