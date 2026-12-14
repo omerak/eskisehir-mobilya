@@ -93,12 +93,20 @@ for(const dir of pages) {
     assert.ok(html.includes('class="actions"') && html.includes('class="about-cover"'));
     assert.ok(!html.includes('undefined') && !html.includes('class="journal-post"'));
   }
+  if(dir==='blog/'){
+    const list=data.find(o=>o['@type']==='ItemList');
+    const articleUrls=articles.map(p=>url+p.yol+'/');
+    assert.equal(list.numberOfItems,articles.length);
+    assert.deepEqual(list.itemListElement.map(item=>item.item),articleUrls);
+    assert.deepEqual([...html.matchAll(/<a [^>]*href="([^"]+)"[^>]* data-topic=/g)].map(([,href])=>new URL(href,url).href),articleUrls);
+  }
   if(type==='BlogPosting'){
     assert.ok(html.includes('href="../../hakkimizda/" rel="author"'));
     const p=articles.find(a=>dir==='blog/'+a.yol+'/');
     assert.ok(p.count>=800 && p.count<=1200,p.yol+' kelime '+p.count);
     const target='../../'+p.hedef+(p.hedef.startsWith('#')?'':'/');
     assert.ok(html.includes('class="em-link em-main" href="'+target+'"'));
+    assert.ok(html.includes('>'+(p.whatsappDugme||'WhatsApp’tan fiyat al')+'</a>'));
     assert.ok(html.includes(encodeURIComponent('Merhaba, '+p.mesaj+'.')));
     assert.equal((html.match(/<aside class="em-promo"/g)||[]).length,1);
     assert.equal((html.match(/<details>/g)||[]).length,3);

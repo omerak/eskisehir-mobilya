@@ -129,8 +129,8 @@ function detail(s){
     </section>
     ${faq([...s.sorular,sorular[0],sorular[1]],s)}
     ${selection('../',({
-      'gardirop-montaji':[4,12,8], 'mobilya-sokme-takma':[6,10,9], 'yatak-odasi-montaji':[15,4,7],
-      'tv-unitesi-montaji':[14,3,11], 'hazir-mobilya-montaji':[2,11,5], 'mutfak-dolabi-montaji':[13,11,1],
+      'gardirop-montaji':[21,4,12], 'mobilya-sokme-takma':[16,17,6], 'yatak-odasi-montaji':[17,15,4],
+      'tv-unitesi-montaji':[14,3,11], 'hazir-mobilya-montaji':[18,19,20], 'mutfak-dolabi-montaji':[13,11,1],
       'banyo-dolabi-montaji':[3,13,5]
     })[s.yol],'Kurulumdan önce okuyun')}
     <section class="section wrap more">

@@ -22,7 +22,7 @@ import {promo} from './banner.mjs';
  const metaLine=p=>`<div class="journal-by"><span>${p.kategori}</span><span>${icon('Clock3',15)} ${p.minutes} dk okuma</span></div>`;
  const card=(p,pre,h=3)=>`<a class="journal-card" href="${pre}blog/${p.yol}/" data-topic="${p.kategori}"><div class="journal-cover">${photo(p,pre)}</div>${metaLine(p)}<h${h}>${html(p.title)}</h${h}><span class="read-link">Yazıyı oku ${icon('ChevronRight',17)}</span></a>`;
  const grid=(posts,pre,h)=>`<div class="journal-grid">${posts.map(p=>card(p,pre,h)).join('')}</div>`;
- function selection(pre='',ids=[1,2,6],heading='Montaj rehberleri'){
+ function selection(pre='',ids=[16,18,1],heading='Montaj rehberleri'){
   return `<section class="wrap section reading"><div class="section-head"><h2>${heading}</h2><a href="${pre}blog/" class="text-link">Tüm yazılar ${icon('ChevronRight',18)}</a></div>${grid(ids.map(find).filter(Boolean),pre,3)}</section>`;
  }
  function inline(t){
@@ -81,7 +81,7 @@ import {promo} from './banner.mjs';
    <div class="list-help"><div><h2>Hangi mobilya kurulacak?</h2><p>Montajın kapsamını ve teklif için gereken bilgileri inceleyin.</p></div><a class="button secondary" href="../#hizmetler">Hizmetlere göz at ${icon('ChevronRight',19)}</a></div></section>`;
  }
  function blogSpec(p=null){
-  const title=p?.seo||'Eskişehir Mobilya Montaj Rehberi | Fiyatlar ve Kurulum',desc=p?.aciklama||'Eskişehir’de montaj ücretleri, IKEA mobilya kurulumu, taşınma, dolap ölçüleri ve oda hazırlığı için pratik rehberler ve kontrol listeleri.';
+  const title=p?.seo||'Eskişehir Mobilya Montaj Rehberi | Fiyatlar ve Kurulum',desc=p?.aciklama||'Eskişehir’de mobilya montajı, acil söküm, taşınma, IKEA ve Koçtaş ürünlerinin kurulumu için pratik rehberler, ölçü örnekleri ve fiyat bilgileri.';
   const url=mkURL(p),img=p||articles[0],social=root+'assets/blog/'+img.resim+'-1000.webp';
   const parent={'@id':root+'#isletme'},element=(position,name,item)=>({'@type':'ListItem',position,name,item});
   const crumbs=[element(1,'Ana Sayfa',root),element(2,'Blog',mkURL())];

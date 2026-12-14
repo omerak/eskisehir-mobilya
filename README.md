@@ -1,6 +1,6 @@
 # Eskişehir Mobilya
 
-[eskisehirmobilya.com](https://eskisehirmobilya.com/) için ana sayfa, [Hakkımızda](https://eskisehirmobilya.com/hakkimizda/), [16 hizmet bölgesi ve bölge dizini](https://eskisehirmobilya.com/hizmet-bolgelerimiz/), 7 hizmet sayfası ve [15 yazılık montaj rehberi](https://eskisehirmobilya.com/blog/) bulunur. GitHub Pages, `main` dalındaki `docs/` klasöründen yayın yapar.
+[eskisehirmobilya.com](https://eskisehirmobilya.com/) için ana sayfa, [Hakkımızda](https://eskisehirmobilya.com/hakkimizda/), [16 hizmet bölgesi ve bölge dizini](https://eskisehirmobilya.com/hizmet-bolgelerimiz/), 7 hizmet sayfası ve [21 yazılık montaj rehberi](https://eskisehirmobilya.com/blog/) bulunur. GitHub Pages, `main` dalındaki `docs/` klasöründen yayın yapar.
 
 ## Güncelleme
 

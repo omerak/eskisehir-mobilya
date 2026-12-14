@@ -11,7 +11,7 @@
 Siteyi güncellemek için Node.js 20 veya daha yeni bir sürüm yeterlidir. Harici paket ve veritabanı gerekmez.
 
 - `src/icerik.mjs` içinde telefon, Instagram, çalışma saati, alan adı, hizmet içerikleri ve görsel bilgileri bulunur.
-- `build.mjs` ana sayfayı, Hakkımızda sayfasını, 7 hizmet sayfasını, blog dizinini, 15 rehberi, site haritasını ve robots.txt dosyasını oluşturur.
+- `build.mjs` ana sayfayı, Hakkımızda sayfasını, 7 hizmet sayfasını, blog dizinini, 21 rehberi, site haritasını ve robots.txt dosyasını oluşturur.
 - `src/hakkimizda.mjs` ekibin tanıtımını ve AboutPage verisini, `src/hakkimizda.css` sayfa tasarımını içerir. Kapak için yapay zekâyla üretilen temsili atölye görselinin üç WebP sürümü `src/assets/images/mobilya-imalati-olcu-*` adıyla saklanır.
 - `src/ortak.mjs` ortak menüleri, üst ve alt bölümleri, meta etiketleri ve yapılandırılmış verileri içerir.
 - `src/site.css`, `src/site.js`, `src/marka.svg` ve `src/icons.json` görünümü ve etkileşimleri belirler.
@@ -19,8 +19,8 @@ Siteyi güncellemek için Node.js 20 veya daha yeni bir sürüm yeterlidir. Hari
 
 ## Blog ve hizmet kartları
 
-- `src/yazilar/01.md` ile `15.md` arasındaki dosyalar yazı metinlerini içerir. Her yazıda `<!-- hizmet -->` satırı, kartın konumunu belirler. Kart satırının üstünde ve altında birer boş satır bırakın. Son bölümde `## Sık sorulan sorular` başlığının altında üç adet `###` soru ve kısa yanıt vardır.
-- `src/rehber.json` dosyasında her yazının numarası, adresi, SEO başlığı ve açıklaması, görseli, hizmet hedefi, kart metinleri ve WhatsApp mesajı bulunur. `ilgili` alanı diğer üç yazının numarasını içerir.
+- `src/yazilar/01.md` ile `21.md` arasındaki dosyalar yazı metinlerini içerir. Her yazıda `<!-- hizmet -->` satırı, kartın konumunu belirler. Kart satırının üstünde ve altında birer boş satır bırakın. Son bölümde `## Sık sorulan sorular` başlığının altında üç adet `###` soru ve kısa yanıt vardır.
+- `src/rehber.json` dosyasında her yazının numarası, adresi, SEO başlığı ve açıklaması, görseli, hizmet hedefi, kart metinleri ve WhatsApp mesajı bulunur. Dosya sırası blogdaki gösterim sırasını belirler. İlk yazı öne çıkar. `ilgili` alanı diğer üç yazının numarasını içerir. Gerekirse `whatsappDugme` ile randevu veya fiyat talebine uygun düğme metni verilebilir.
 - `src/blog.mjs` ve `src/blog.css` blog görünümünü, `src/banner.mjs` ve `src/banner.css` ise görsel hizmet kartını belirler. Kartlar ilgili hizmet sayfasını açar. Usta seçimi rehberi ana sayfadaki hizmet listesine yönlendirir.
 - `src/assets/blog` içinde her yazıya özel temsili görsellerin 500 ve 1.000 piksel genişliğinde WebP sürümleri yer alır. Yapay zekâyla üretilen bu görseller tamamlanmış müşteri işlerini belgelemiyor.
 - Yazılardaki fiyat ve süre örnekleri için metindeki kaynaklara bakabilirsiniz. Yayından önce tutarların güncelliğini kontrol edin. Gerçek yayın günü farklıysa `src/blog.mjs` içindeki `stamp` ve `dateLabel` alanlarını güncelleyin.

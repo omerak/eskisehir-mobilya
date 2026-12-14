@@ -1,5 +1,127 @@
 [
   {
+    "id": 16,
+    "yol": "eskisehir-acil-mobilya-sokme-ustasi",
+    "resim": "acil-sokum",
+    "kategori": "Taşınma",
+    "hedef": "mobilya-sokme-takma",
+    "seo": "Eskişehir’de Acil Mobilya Sökme Ustası | Taşınma Günü",
+    "aciklama": "Nakliye aracı bekliyor, dolap odadan çıkmıyor mu? Eskişehir’de acil mobilya sökümü için ustaya göndereceğiniz fotoğrafları ve örnek mesajı inceleyin.",
+    "alt": "Taşınma kolilerinin yanında ahşap gardırobun bağlantılarını söken usta",
+    "cagri": "Nakliye aracı kaçta ayrılacak?",
+    "metin": "Mahallenizi, son yükleme saatini ve mobilyanın fotoğrafını gönderin. Söküm için uygun zamanı kontrol edelim.",
+    "dugme": "Sökme ve takma hizmetini gör",
+    "whatsappDugme": "WhatsApp’tan saat sor",
+    "mesaj": "taşınma için acil mobilya sökümü gerekiyor. Bugün hangi saatte gelebileceğinizi ve söküm ücretini öğrenmek istiyorum",
+    "ilgili": [
+      17,
+      10,
+      6
+    ],
+    "odak": "46%"
+  },
+  {
+    "id": 17,
+    "yol": "eskisehir-baza-karyola-sokme-takma",
+    "resim": "baza-karyola",
+    "kategori": "Taşınma",
+    "hedef": "yatak-odasi-montaji",
+    "seo": "Eskişehir’de Baza, Başlık ve Karyola Sökme Takma",
+    "aciklama": "Taşınırken baza ikiye ayrılır mı, başlık kapıdan geçer mi? Eskişehir’de baza ve karyola sökme takma için ölçüleri, parça takibini ve kurulum sırasını öğrenin.",
+    "alt": "Geniş kumaş başlığın önünde yan yana duran iki parçalı çift kişilik baza",
+    "cagri": "Yeni evde önce yatağı mı kuralım?",
+    "metin": "Baza ve başlığın fotoğrafını iki adresin mahalleleriyle birlikte iletin. Söküm ve yeniden kurulumu planlayalım.",
+    "dugme": "Yatak odası montajını incele",
+    "mesaj": "taşınırken baza veya karyolamın sökülmesi ve yeni evde kurulması için teklif almak istiyorum",
+    "ilgili": [
+      15,
+      16,
+      6
+    ],
+    "odak": "50%"
+  },
+  {
+    "id": 18,
+    "yol": "eskisehir-koctas-mobilya-montaji",
+    "resim": "koctas-antre",
+    "kategori": "Hazır mobilya",
+    "hedef": "hazir-mobilya-montaji",
+    "seo": "Eskişehir Koçtaş Mobilya Montajı | Portmanto ve Ayakkabılık",
+    "aciklama": "Koçtaş’tan aldığınız portmanto, vestiyer ve ayakkabılık için antreyi nasıl ölçersiniz? Eskişehir’de bağımsız montaj teklifi almadan önce kontrol edin.",
+    "alt": "Antrede giriş kapısının yanına yerleştirilmiş askılı portmanto, ayna ve ayakkabılık",
+    "cagri": "Portmantonuz için yer ayıralım",
+    "metin": "Koçtaş ürün kodunu ve kapının açıldığı yönü gösteren bir fotoğrafı paylaşın. Bağımsız kurulum için fiyat alın.",
+    "dugme": "Hazır mobilya montajını gör",
+    "mesaj": "Koçtaş’tan aldığım antre mobilyası için bağımsız montaj hizmeti ve fiyatı hakkında bilgi almak istiyorum",
+    "ilgili": [
+      11,
+      20,
+      19
+    ],
+    "odak": "53%"
+  },
+  {
+    "id": 19,
+    "yol": "eskisehir-ikea-kallax-billy-montaji",
+    "resim": "kallax-billy",
+    "kategori": "Hazır mobilya",
+    "hedef": "hazir-mobilya-montaji",
+    "seo": "Eskişehir IKEA KALLAX ve BILLY Kitaplık Montajı",
+    "aciklama": "KALLAX ve BILLY aynı duvara sığar mı? Ölçü örneklerini inceleyin, Eskişehir’de IKEA raf ve kitaplık montajı için ürün kodlarını ve ek modülleri hazırlayın.",
+    "alt": "Kitaplarla dolu beyaz kitaplık ve yanında yatay yerleştirilmiş kare gözlü raf ünitesi",
+    "cagri": "Kitaplığınızı nereye kuralım?",
+    "metin": "IKEA ürün numaralarını, rafın yönünü ve ek modülleri yazın. Kitaplığınız için bağımsız montaj teklifi hazırlayalım.",
+    "dugme": "Kitaplık kurulumunu incele",
+    "mesaj": "IKEA KALLAX veya BILLY kurulumu için bağımsız montaj teklifi almak istiyorum",
+    "ilgili": [
+      2,
+      7,
+      12
+    ],
+    "odak": "43%"
+  },
+  {
+    "id": 20,
+    "yol": "eskisehir-yarim-kalan-mobilya-montaji",
+    "resim": "yarim-montaj",
+    "kategori": "Fiyat ve randevu",
+    "hedef": "hazir-mobilya-montaji",
+    "seo": "Eskişehir’de Yarım Kalan Mobilya Montajı | Hızlı Usta Desteği",
+    "aciklama": "Çekmece oturmadı veya masa kurulumu yarım mı kaldı? Eskişehir’de hızlı montaj desteği için hangi fotoğrafları göndereceğinizi örneklerle öğrenin.",
+    "alt": "Çekmecesi henüz takılmamış ahşap şifonyer, tornavida ve bağlantı parçaları",
+    "cagri": "Kurulum hangi adımda kaldı?",
+    "metin": "Mobilyanın son halini ve kılavuzdaki adımı paylaşın. Kalan işi ve en yakın uygun saati birlikte değerlendirelim.",
+    "dugme": "Montaj desteğini incele",
+    "whatsappDugme": "WhatsApp’tan saat sor",
+    "mesaj": "mobilyamın montajı yarım kaldı. Kalan iş için en yakın uygun saati ve ücreti öğrenmek istiyorum",
+    "ilgili": [
+      5,
+      11,
+      3
+    ],
+    "odak": "49%"
+  },
+  {
+    "id": 21,
+    "yol": "eskisehir-surgulu-dolap-kapak-ayari",
+    "resim": "surgulu-dolap",
+    "kategori": "Oda ve dolap",
+    "hedef": "gardirop-montaji",
+    "seo": "Eskişehir’de Sürgülü Dolap Montajı ve Gardırop Kapak Ayarı",
+    "aciklama": "Sürgülü gardırop kapağı taşınma sonrası takılıyor mu? Eskişehir’de kapak ayarı, yeniden montaj veya parça kontrolü için ustaya ne ileteceğinizi öğrenin.",
+    "alt": "Ahşap ve açık renkli sürgülü gardırop kapaklarının hizasını kontrol eden usta",
+    "cagri": "Gardırop kapağınız nerede takılıyor?",
+    "metin": "Kapak sayısını, dolabın fotoğrafını ve sorunun ne zaman başladığını paylaşın. Gerekli işlemi birlikte belirleyelim.",
+    "dugme": "Gardırop montajını incele",
+    "mesaj": "sürgülü gardırobumun kapak ayarı ve yerinde kontrolü için fiyat almak istiyorum",
+    "ilgili": [
+      4,
+      12,
+      8
+    ],
+    "odak": "62%"
+  },
+  {
     "id": 1,
     "yol": "eskisehir-mobilya-montaj-fiyatlari",
     "resim": "montaj-fiyatlari",
@@ -34,9 +156,9 @@
     "dugme": "Bağımsız montaj hizmetini gör",
     "mesaj": "IKEA ürünlerim için bağımsız montaj teklifi almak istiyorum",
     "ilgili": [
+      19,
       12,
-      11,
-      1
+      11
     ],
     "odak": "47%"
   },
@@ -74,9 +196,9 @@
     "dugme": "Gardırop montajını incele",
     "mesaj": "gardırobumun montaj süresini ve fiyatını öğrenmek istiyorum",
     "ilgili": [
+      21,
       12,
-      15,
-      8
+      15
     ],
     "odak": "80%"
   },
@@ -94,11 +216,12 @@
     "dugme": "Kurulum kapsamına bak",
     "mesaj": "bugün için uygun montaj saatiniz var mı diye sormak istiyorum",
     "ilgili": [
-      11,
-      1,
-      15
+      20,
+      16,
+      1
     ],
-    "odak": "40%"
+    "odak": "40%",
+    "whatsappDugme": "WhatsApp’tan saat sor"
   },
   {
     "id": 6,
@@ -114,9 +237,9 @@
     "dugme": "Sökme ve takma hizmetini gör",
     "mesaj": "taşınma için mobilya söküm ve yeniden kurulum fiyatı almak istiyorum",
     "ilgili": [
+      16,
       10,
-      8,
-      9
+      17
     ],
     "odak": "52%"
   },
@@ -214,9 +337,9 @@
     "dugme": "Demonte mobilya montajını gör",
     "mesaj": "internetten aldığım demonte mobilyaları kurdurmak istiyorum",
     "ilgili": [
-      5,
-      2,
-      1
+      18,
+      20,
+      2
     ],
     "odak": "40%"
   },
@@ -234,9 +357,9 @@
     "dugme": "Gardırop hizmetine git",
     "mesaj": "IKEA PAX planım için bağımsız montaj teklifi almak istiyorum",
     "ilgili": [
+      21,
       2,
-      4,
-      8
+      4
     ],
     "odak": "48%"
   },
@@ -294,9 +417,9 @@
     "dugme": "Yatak odası montajını incele",
     "mesaj": "yatak odası takımım için fiyat ve kurulum süresi öğrenmek istiyorum",
     "ilgili": [
+      17,
       4,
-      5,
-      12
+      5
     ],
     "odak": "28%"
   }
