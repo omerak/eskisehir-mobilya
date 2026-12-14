@@ -1,7 +1,7 @@
 import {readFileSync} from 'node:fs';
 import {firma, gorseller, tumHizmetler} from './icerik.mjs';
 import {articles} from './blog.mjs';
-import {icon, image, html, dis, whats, tel} from './ortak.mjs';
+import {icon, image, picture, html, dis, whats, tel} from './ortak.mjs';
 
 export const regions=JSON.parse(readFileSync(new URL('./bolgeler.json',import.meta.url),'utf8'));
 export const regionRoot='hizmet-bolgelerimiz/';
@@ -83,7 +83,7 @@ export function areaIndex(){
 function quote(r,featured){
   return `<aside class="quote local-quote" id="fiyat" aria-labelledby="fiyat-baslik">
     <h2 id="fiyat-baslik">Montaj fiyatı alın</h2>
-    <p>Konumunuzu ekledik. Mobilyanızı seçip teklif isteyin.</p>
+    <p>Bölgeniz seçili. Mobilyanızı seçip teklif isteyin.</p>
     <form id="teklif" data-phone="${whats}" hidden>
       <label for="bolge">Hizmet bölgesi</label>
       <div class="local-address"><input name="bolge" id="bolge" readonly value="${label(r)}"><a href="../" aria-label="Hizmet bölgesini değiştir">Değiştir</a></div>
@@ -134,7 +134,7 @@ export function areaDetail(r){
           <a class="button secondary" href="#fiyat">Teklif formu ${icon('ChevronDown',18)}</a>
         </div>
       </div>
-      <img class="place-hero" width="1000" height="500" src="${src}-1000.webp" srcset="${src}-500.webp 500w, ${src}-1000.webp 1000w" sizes="(max-width:820px) 90vw, (max-width:1480px) 41vw, 616px" style="object-position:${a.odak} 50%" alt="${html(a.alt)}" fetchpriority="high" loading="eager">
+      ${picture(src+'-500.webp',`<img class="place-hero" width="1000" height="500" src="${src}-1000.webp" srcset="${src}-500.webp 500w, ${src}-1000.webp 1000w" sizes="(max-width:820px) 90vw, (max-width:1480px) 41vw, 616px" style="object-position:${a.odak} 50%" alt="${html(a.alt)}" fetchpriority="high" loading="eager">`)}
     </div>
   </div></section>
   <div class="wrap section area-main">

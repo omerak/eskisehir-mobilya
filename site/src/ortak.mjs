@@ -14,12 +14,16 @@ export const tel='tel:+'+num;
 export const whats='https://wa.me/'+num;
 export const fiyat=(name)=>name?whats+'?text='+encodeURIComponent('Merhaba, '+name.toLocaleLowerCase('tr')+' için fiyat almak istiyorum.'):whats;
 export const dis='target="_blank" rel="noopener noreferrer"';
+// Dar ekranlarda 1.000 piksel ve üzeri dosyaları indirmeden fotoğrafı göster.
+export const picture=(small,img)=>`<picture><source media="(max-width: 440px)" srcset="${small}">${img}</picture>`;
 export const image=(key, prefix, sizes, isHero=false, cls='')=>{
   const meta=gorseller[key];
   const file=prefix+'assets/images/'+key;
-  return `<img class="${cls}" width="${meta.boyut[0]}" height="${meta.boyut[1]}" alt="${meta.alt}" src="${file}-1280.webp"
-     srcset="${(meta.enler || [480,800,1280]).map(w=>file+'-'+w+'.webp '+w+'w').join(', ')}"
-     sizes="${sizes}" ${isHero?'fetchpriority="high" loading="eager"':'loading="lazy"'} decoding="async">`
+  const widths=meta.enler || [480,800,1280];
+  const tag=`<img class="${cls}" width="${meta.boyut[0]}" height="${meta.boyut[1]}" alt="${meta.alt}" src="${file}-1280.webp"
+     srcset="${widths.map(w=>file+'-'+w+'.webp '+w+'w').join(', ')}"
+     sizes="${sizes}" ${isHero?'fetchpriority="high" loading="eager"':'loading="lazy"'} decoding="async">`;
+  return picture(file+'-'+widths[0]+'.webp',tag);
 };
 export const actions = (s,css='') => `<div class="actions ${css}">
   <a class="button primary" ${dis} href="${fiyat(s?.ad)}">${icon('WhatsApp',25)}WhatsApp’tan Fiyat Al</a>
@@ -164,8 +168,8 @@ export function page(content,s=null,view=null) {
   <meta property="og:image" content="${social}">
   <meta property="og:image:alt" content="${html(view?.alt||gorseller[s?.resim||'eskisehir-mobilya-montaji'].alt)}">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="${prefix}assets/site.css?v=20261214b">
-  <link rel="stylesheet" href="${prefix}assets/${pageClass==='about'?'hakkimizda':['area','areas'].includes(pageClass)?'bolgeler':'blog'}.css">
+  <link rel="stylesheet" href="${prefix}assets/site.css?v=20261214c">
+  <link rel="stylesheet" href="${prefix}assets/${pageClass==='about'?'hakkimizda':['area','areas'].includes(pageClass)?'bolgeler':'blog'}.css?v=20261214c">
   <script>
     if (location.hostname === "${new URL(site).hostname}") {
       const tag = document.createElement('script');

@@ -1,6 +1,6 @@
 import {readFileSync} from 'node:fs';
 import {firma,tumHizmetler} from './icerik.mjs';
-import {icon,html,whats,dis} from './ortak.mjs';
+import {icon,html,whats,dis,picture} from './ortak.mjs';
 import {promo} from './banner.mjs';
 
  const data=JSON.parse(readFileSync(new URL('./rehber.json', import.meta.url),'utf-8'));
@@ -17,7 +17,7 @@ import {promo} from './banner.mjs';
  const find=id=>articles.find(p=>p.id===id);
  const photo=(p,pre,hero=false,cls='',decorative=false)=>{
   const path=pre+'assets/blog/'+p.resim;
-  return `<img src="${path}-1000.webp" srcset="${path}-500.webp 500w, ${path}-1000.webp 1000w" sizes="${hero?'(max-width: 880px) 94vw, 52vw':'(max-width: 640px) 93vw, (max-width: 980px) 44vw, 405px'}" class="${cls}" style="object-position:${p.odak} 50%" width="1000" height="500" alt="${decorative?'':html(p.alt)}" ${hero?'fetchpriority="high" loading="eager"':'loading="lazy"'} decoding="async">`
+  return picture(path+'-500.webp',`<img src="${path}-1000.webp" srcset="${path}-500.webp 500w, ${path}-1000.webp 1000w" sizes="${hero?'(max-width: 880px) 94vw, 52vw':'(max-width: 640px) 93vw, (max-width: 980px) 44vw, 405px'}" class="${cls}" style="object-position:${p.odak} 50%" width="1000" height="500" alt="${decorative?'':html(p.alt)}" ${hero?'fetchpriority="high" loading="eager"':'loading="lazy"'} decoding="async">`)
  };
  const metaLine=p=>`<div class="journal-by"><span>${p.kategori}</span><span>${icon('Clock3',15)} ${p.minutes} dk okuma</span></div>`;
  const card=(p,pre,h=3)=>`<a class="journal-card" href="${pre}blog/${p.yol}/" data-topic="${p.kategori}"><div class="journal-cover">${photo(p,pre)}</div>${metaLine(p)}<h${h}>${html(p.title)}</h${h}><span class="read-link">Yazıyı oku ${icon('ChevronRight',17)}</span></a>`;

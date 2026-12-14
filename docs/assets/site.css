@@ -27,8 +27,14 @@ a{color:inherit;text-decoration:none}
 button,summary,select{cursor:pointer}
 button{border:0;padding:0;background:none}
 button,a,summary{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+picture{display:contents}
 img{display:block;width:100%;height:auto}
 [hidden],.mob-only,.nav-toggle{display:none!important}
+/* Sayfa çizildiğinde filtre ve form için yer ayır. Betiksiz gezinmede gizli kalsın. */
+@media (scripting:enabled){
+  .area-finder[hidden],.journal-controls[hidden]{display:flex!important;visibility:hidden}
+  #teklif[hidden]{display:block!important;visibility:hidden}
+}
 ::selection{background:#ffdbbc;color:#291508}
 :focus-visible{outline:3px solid #2978b0;outline-offset:5px}
 .ic{display:block;flex:none}

@@ -20,6 +20,13 @@ let links=0,wa=0,tels=0;
 for(const dir of pages) {
   const html = read(dir+'index.html');
   const url = firma.alan+dir;
+  assert.equal((html.match(/rel="canonical"/g)||[]).length,1,dir);
+  assert.ok(html.includes('property="og:url" content="'+url+'"')&&html.includes('lang="tr"'),url);
+  const social=html.match(/property="og:image" content="([^"]+)"/)?.[1];
+  assert.ok(social?.startsWith(firma.alan)&&fs.existsSync(path.join('dist',social.slice(firma.alan.length))),dir);
+  for(const [img] of html.matchAll(/<img [^>]+>/g)){
+    for(const attr of ['alt','width','height'])assert.ok(img.includes(' '+attr+'="'),dir+' '+attr);
+  }
   const ids = Array.from(html.matchAll(/\sid="(.*?)"/g),m=>m[1]);
   assert.equal(new Set(ids).size,ids.length);
   assert.equal((html.match(/<h1[ >]/g)||[]).length,1,dir);
@@ -39,6 +46,7 @@ for(const dir of pages) {
   descs.add(html.match(/<meta name="description" content="(.*?)"/)[1]);
   const data = JSON.parse(html.match(/<script type="application\/ld\+json">(.*?)<\/script>/)[1])['@graph'];
   assert.equal(data[0].telephone,tel.slice(4));
+  if(dir)assert.equal(data.find(n=>n['@type']==='BreadcrumbList')?.itemListElement.at(-1).item,url);
   const aboutURL=firma.alan+'hakkimizda/';
   for (const element of ['header','footer']){
     const part=html.match(new RegExp('<'+element+'[^>]*>([\\s\\S]*?)</'+element+'>'))[1];

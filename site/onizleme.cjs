@@ -12,6 +12,7 @@ const directories=[...read('sitemap.xml').matchAll(/<loc>(.*?)<\/loc>/g)].map(([
 for(const dir of directories) {
   const page=read(dir+'index.html');
   const body=page.match(/<body[^>]*>([\s\S]*?)<\/body>/)[1]
+    .replace(/<source [^>]*>/g,'')
     .replace(/\s*srcset="[^"]+"\s*sizes="[^"]+"/g,'')
     .replace(/src="(?:\.\.\/)*assets\/([^"]+)"/g,(_,file)=>{
        media[file] ??= uri(file,file.endsWith('.svg')?'image/svg+xml':'image/webp');
