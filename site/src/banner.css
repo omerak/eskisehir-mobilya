@@ -1,0 +1,20 @@
+.em-box{container-type:inline-size;isolation:isolate;width:100%;color-scheme:light;font:400 16px/1.5 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.em-box *{box-sizing:border-box}
+.em-promo{border-radius:20px;overflow:hidden;display:grid;position:relative;grid-template-columns:55% 45%;background:#22211f;color:#fff;letter-spacing:-.012em;text-align:left}
+.em-promo figure{margin:0;position:relative;min-height:258px}
+.em-promo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--f,50%) 50%;margin:0}
+.em-promo figure:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#22211f,transparent 34%)}
+.em-promo .em-content{align-self:center;padding:clamp(24px,4.6cqw,46px);padding-right:3%;z-index:1}
+.em-promo .em-caption{display:flex;align-items:center;gap:9px;font-size:12px;text-transform:uppercase;font-weight:720;color:#ffab7f;letter-spacing:.1em}
+.em-promo .em-caption:before{content:"";display:block;flex:none;width:21px;height:3px;background:#ff7838}
+.em-promo .em-hook{font-size:clamp(25px,4.2cqw,39px);line-height:1.09;letter-spacing:-.045em;display:block;font-weight:730;text-wrap:balance;margin:14px 0 11px;color:white}
+.em-promo .em-copy{display:block;color:#e1dedb;line-height:1.52;font-size:clamp(15px,2cqw,17px);text-wrap:pretty;margin:0}
+.em-promo .em-row{margin-top:23px;display:flex;align-items:center;flex-wrap:wrap;gap:6px 19px}
+.em-promo a.em-link{font-size:15px;font-weight:640;text-decoration:none;color:white;line-height:1.29;display:inline-flex;gap:10px;justify-content:center;align-items:center;min-height:46px;border-radius:11px}
+.em-promo a.em-main{background:#cc4009;padding:13px 16px}
+.em-promo a.em-main:hover{background:#ae3404}
+.em-promo a.em-main i{font-size:20px;line-height:1;font-style:normal}
+.em-promo a.em-second{font-size:14px;color:#fff;text-decoration:underline;text-decoration-color:#a5a19d;text-underline-offset:5px}
+.em-promo a.em-second:hover{color:#ffab7f}
+.em-promo a:focus-visible{outline:3px solid #ffc594;outline-offset:4px}
+@container (max-width:580px){.em-promo{display:flex;flex-direction:column-reverse;border-radius:16px}.em-promo .em-content{padding:8px 22px 19px;width:100%}.em-promo figure{aspect-ratio:2.35;min-height:0;width:100%}.em-promo figure:after{background:linear-gradient(0deg,#22211f,transparent 38%)}.em-promo a.em-link{width:100%}.em-promo .em-row{gap:0;margin-top:18px}.em-promo .em-caption{font-size:11px}.em-promo .em-hook{font-size:clamp(23px,6.8cqw,30px)}}

@@ -4,10 +4,14 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
+    "dev": "npm run build:site && vite site/dist",
+    "build": "npm run build:site && node site/yayin.mjs",
+    "build:site": "node site/build.mjs && node site/kontrol.mjs",
+    "dev:legacy": "vite",
+    "build:legacy": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview",
+    "preview": "vite preview --outDir site/dist",
+    "preview:legacy": "vite preview",
     "typecheck": "tsc --noEmit -p tsconfig.app.json"
   },
   "dependencies": {

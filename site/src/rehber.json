@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "yol": "eskisehir-mobilya-montaj-fiyatlari",
+    "resim": "montaj-fiyatlari",
+    "kategori": "Fiyat ve randevu",
+    "hedef": "hazir-mobilya-montaji",
+    "seo": "Eskişehir Mobilya Montaj Fiyatları 2026 | Örnek Teklifler",
+    "aciklama": "Şifonyer, gardırop ve takım kurulumuna ait 2026 Eskişehir fiyat örneklerini karşılaştırın. Hangi işlerin ücrete girdiğini ve nasıl teklif alacağınızı öğrenin.",
+    "alt": "Dolap çizimi, hesap makinesi, ahşap örnekleri ve şerit metre",
+    "cagri": "Sizin mobilyanız ne kadara kurulur?",
+    "metin": "Ürün bağlantısını ve mahallenizi gönderin. Paketleri açmadan önce toplam ücreti öğrenin.",
+    "dugme": "Hazır mobilya montajını incele",
+    "mesaj": "mobilya montajı için fiyat almak istiyorum",
+    "ilgili": [
+      4,
+      6,
+      11
+    ],
+    "odak": "53%"
+  },
+  {
+    "id": 2,
+    "yol": "eskisehir-ikea-montaj-hizmeti",
+    "resim": "ikea-montaj",
+    "kategori": "Hazır mobilya",
+    "hedef": "hazir-mobilya-montaji",
+    "seo": "Eskişehir’de IKEA Montaj Hizmeti ve Ücretleri",
+    "aciklama": "IKEA siparişinizde kurulumu kontrol edin. Eskişehir’de mağaza hizmetiyle bağımsız montajı karşılaştırın, fiyat için hangi ürün bilgilerini göndereceğinizi görün.",
+    "alt": "Kutudan çıkan beyaz mobilya parçaları ve kurulum şemasını inceleyen usta",
+    "cagri": "Kutular geldi, sıra kurulumda",
+    "metin": "IKEA ürün numaranızı paylaşın. Dolaptan kitaplığa, tüm parçalar için tek randevu planlayalım.",
+    "dugme": "Bağımsız montaj hizmetini gör",
+    "mesaj": "IKEA ürünlerim için bağımsız montaj teklifi almak istiyorum",
+    "ilgili": [
+      12,
+      11,
+      1
+    ],
+    "odak": "47%"
+  },
+  {
+    "id": 3,
+    "yol": "eskisehir-mobilya-montaj-ustasi-secimi",
+    "resim": "usta-secimi",
+    "kategori": "Fiyat ve randevu",
+    "hedef": "#hizmetler",
+    "seo": "Eskişehir’de Mobilya Montaj Ustası Seçmek İçin 7 Soru",
+    "aciklama": "Eskişehir’de usta seçerken benzer işlerden teslim kontrolüne kadar sorabileceğiniz yedi soruyla mobilya montaj tekliflerini aynı koşullarda karşılaştırın.",
+    "alt": "Montaj ustası ev sahibiyle birlikte ahşap dolap kapaklarını inceliyor",
+    "cagri": "İşin kapsamını baştan konuşalım",
+    "metin": "Hangi mobilyaları kuracağımızı, neleri kontrol edeceğimizi ve teklif için gerekenleri görün.",
+    "dugme": "Montaj hizmetlerini karşılaştır",
+    "mesaj": "mobilyalarım için montaj kapsamını ve ücreti öğrenmek istiyorum",
+    "ilgili": [
+      1,
+      5,
+      10
+    ],
+    "odak": "46%"
+  },
+  {
+    "id": 4,
+    "yol": "eskisehir-gardirop-montaj-fiyati-suresi",
+    "resim": "gardirop",
+    "kategori": "Oda ve dolap",
+    "hedef": "gardirop-montaji",
+    "seo": "Eskişehir Gardırop Montaj Fiyatı ve Kurulum Süresi",
+    "aciklama": "Üç kapaklı dolaplar için Tepebaşı’ndan fiyat örnekleri, PAX süreleri ve Eskişehir’de gardırop kurulumundan önce ölçmeniz gereken alanlar.",
+    "alt": "Dört kapaklı ahşap gardırobun alt menteşesini ayarlayan usta",
+    "cagri": "Gardırobunuza ne kadar zaman ayıralım?",
+    "metin": "Kapak ve çekmece sayısını iletin. Odanıza uygun kurulum planını birlikte çıkaralım.",
+    "dugme": "Gardırop montajını incele",
+    "mesaj": "gardırobumun montaj süresini ve fiyatını öğrenmek istiyorum",
+    "ilgili": [
+      12,
+      15,
+      8
+    ],
+    "odak": "80%"
+  },
+  {
+    "id": 5,
+    "yol": "eskisehir-ayni-gun-mobilya-montaji",
+    "resim": "ayni-gun",
+    "kategori": "Fiyat ve randevu",
+    "hedef": "hazir-mobilya-montaji",
+    "seo": "Eskişehir’de Aynı Gün Mobilya Montajı Mümkün mü?",
+    "aciklama": "Kargonuz bugün mü geldi? Eskişehir’de aynı gün montaj için paketleri kontrol edin ve uygun randevuyu sormak için gerekli bilgileri hazırlayın.",
+    "alt": "Turuncu saplı takım çantasıyla daireye gelen montaj ustası",
+    "cagri": "Bugün için uygun saati sorabilirsiniz",
+    "metin": "Mahallenizi, ürünleri ve evde olacağınız saatleri yazın. En yakın boşluğu kontrol edelim.",
+    "dugme": "Kurulum kapsamına bak",
+    "mesaj": "bugün için uygun montaj saatiniz var mı diye sormak istiyorum",
+    "ilgili": [
+      11,
+      1,
+      15
+    ],
+    "odak": "40%"
+  },
+  {
+    "id": 6,
+    "yol": "eskisehir-mobilya-sokme-takma-fiyatlari",
+    "resim": "sokme-takma",
+    "kategori": "Taşınma",
+    "hedef": "mobilya-sokme-takma",
+    "seo": "Eskişehir Mobilya Sökme Takma Fiyatları ve Nakliye",
+    "aciklama": "Odunpazarı’ndan fiyat örnekleriyle söküm, taşıma ve yeniden kurulum bedellerini ayrı değerlendirin. İki adres için teklif listenizi hazırlayın.",
+    "alt": "Taşınmaya hazır ahşap dolap panelleri, koliler ve ayrılmış bağlantı elemanları",
+    "cagri": "Eski evden yeni eve iki randevu",
+    "metin": "Sökülecek mobilyaları ve iki mahalleyi iletin. Yeni evdeki kurulumu taşınma gününe göre planlayalım.",
+    "dugme": "Sökme ve takma hizmetini gör",
+    "mesaj": "taşınma için mobilya söküm ve yeniden kurulum fiyatı almak istiyorum",
+    "ilgili": [
+      10,
+      8,
+      9
+    ],
+    "odak": "52%"
+  },
+  {
+    "id": 7,
+    "yol": "tepebasi-ogrenci-evi-mobilya-montaji",
+    "resim": "ogrenci-evi",
+    "kategori": "Hazır mobilya",
+    "hedef": "hazir-mobilya-montaji",
+    "seo": "Tepebaşı Öğrenci Evi İçin Ekonomik Mobilya Montajı",
+    "aciklama": "Eskişehir Tepebaşı’nda öğrenci evi için masa, karyola ve kitaplık montajını planlayın. Randevuları birleştirmenin bütçenize etkisini hesaplayın.",
+    "alt": "Küçük öğrenci odasında pencere önüne yerleştirilmiş masa, kitaplar ve yatak",
+    "cagri": "Ev arkadaşınızla tek randevu alın",
+    "metin": "Aynı dairedeki masaları, rafları ve kitaplıkları listeleyin. Toplu kurulum ücretini öğrenin.",
+    "dugme": "Hazır mobilya kurulumuna bak",
+    "mesaj": "Tepebaşı’nda öğrenci evimizde toplu mobilya montajı için fiyat almak istiyorum",
+    "ilgili": [
+      9,
+      5,
+      11
+    ],
+    "odak": "48%"
+  },
+  {
+    "id": 8,
+    "yol": "odunpazari-dolap-sokme-takma",
+    "resim": "dolap-tasima",
+    "kategori": "Taşınma",
+    "hedef": "mobilya-sokme-takma",
+    "seo": "Odunpazarı’nda Dolap Sökme ve Yeniden Kurulum",
+    "aciklama": "Odunpazarı’nda dolabı başka odaya veya yeni eve almadan önce kapıları, koridoru ve tavanı nasıl ölçeceğinizi, hangi fotoğrafları paylaşacağınızı öğrenin.",
+    "alt": "Gardırobun uzun beyaz kapağını gövdeden ayıran montaj ustası",
+    "cagri": "Dolabınız başka odaya mı geçiyor?",
+    "metin": "Eski ve yeni yerini gösterin. Hangi bölümlerin sökülmesi gerektiğini değerlendirelim.",
+    "dugme": "Dolap sökme ve takmayı incele",
+    "mesaj": "Odunpazarı’nda bir dolabın sökülüp yeniden kurulması için bilgi almak istiyorum",
+    "ilgili": [
+      4,
+      6,
+      10
+    ],
+    "odak": "29%"
+  },
+  {
+    "id": 9,
+    "yol": "eskisehir-ikinci-el-mobilya-montaj-maliyeti",
+    "resim": "ikinci-el",
+    "kategori": "Taşınma",
+    "hedef": "mobilya-sokme-takma",
+    "seo": "Eskişehir’de İkinci El Mobilya Montaj Maliyeti",
+    "aciklama": "İkinci el bir dolabın ilan fiyatına söküm, taşıma, kurulum ve parça giderlerini ekleyin. Örnek hesapla satın almadan önce toplam bütçeyi görün.",
+    "alt": "Kullanılmış ceviz renkli dolapta menteşe ve vida yuvalarının kontrolü",
+    "cagri": "Satıcıyla anlaşmadan maliyeti öğrenin",
+    "metin": "İlanı ve bağlantı noktalarının yakın fotoğrafını gönderin. Söküm ve kurulum ihtiyacına bakalım.",
+    "dugme": "Yeniden kurulum hizmetini gör",
+    "mesaj": "ikinci el alacağım mobilyanın söküm ve montaj maliyetini öğrenmek istiyorum",
+    "ilgili": [
+      6,
+      8,
+      7
+    ],
+    "odak": "49%"
+  },
+  {
+    "id": 10,
+    "yol": "nakliyeci-mi-montaj-ustasi-mi",
+    "resim": "nakliye",
+    "kategori": "Taşınma",
+    "hedef": "mobilya-sokme-takma",
+    "seo": "Mobilyayı Nakliyeci mi Sökmeli, Montaj Ustası mı?",
+    "aciklama": "Taşınırken mobilya sökümünü kime bırakmalısınız? Eskişehir’de iki ekibi planlamak için örnek görev dağılımını ve teklife girmesi gereken işleri inceleyin.",
+    "alt": "Taşınma sırasında ahşap paneli koruyucu örtüye saran görevli",
+    "cagri": "Nakliyeciniz hazırsa montajı planlayalım",
+    "metin": "Mobilyaların hangi gün sökülüp hangi adreste kurulacağını iletin. Gerekli işleri belirleyelim.",
+    "dugme": "Söküm kapsamını incele",
+    "mesaj": "nakliye planıma uygun bir söküm ve montaj randevusu almak istiyorum",
+    "ilgili": [
+      6,
+      8,
+      3
+    ],
+    "odak": "57%"
+  },
+  {
+    "id": 11,
+    "yol": "internetten-alinan-mobilya-kurulumu",
+    "resim": "internetten-mobilya",
+    "kategori": "Hazır mobilya",
+    "hedef": "hazir-mobilya-montaji",
+    "seo": "Trendyol ve Hepsiburada Mobilya Kurulumu | Eskişehir",
+    "aciklama": "Demonte mobilyada montajın siparişe dahil olup olmadığını kontrol edin. Eskişehir’de usta çağırmadan önce paketleri ve ürün kodlarını eşleştirin.",
+    "alt": "Yeni teslim edilen iki mobilya kutusunun yanında siparişini kontrol eden kişi",
+    "cagri": "Ürün linkinizle fiyat alın",
+    "metin": "Farklı mağazalardan aldığınız ürünleri aynı ziyarette kurmak için ölçü ve adetlerini paylaşın.",
+    "dugme": "Demonte mobilya montajını gör",
+    "mesaj": "internetten aldığım demonte mobilyaları kurdurmak istiyorum",
+    "ilgili": [
+      5,
+      2,
+      1
+    ],
+    "odak": "40%"
+  },
+  {
+    "id": 12,
+    "yol": "ikea-pax-gardirop-montaji",
+    "resim": "pax",
+    "kategori": "Oda ve dolap",
+    "hedef": "gardirop-montaji",
+    "seo": "IKEA PAX Montajı ve Tavan Payı | Eskişehir",
+    "aciklama": "236 cm PAX iskeleti 238 cm tavana sığar mı? Sürgülü kapak farkını, köşe dolaplarını ve montaj öncesi gereken beş ölçüyü örnekle inceleyin.",
+    "alt": "L şeklinde açık gardırop sistemi, çekmeceler, raflar ve askı bölümleri",
+    "cagri": "PAX planınızı birlikte inceleyelim",
+    "metin": "İç düzeni ve tavan ölçüsünü gönderin. Gövde, çekmece ve kapak montajı için teklif alın.",
+    "dugme": "Gardırop hizmetine git",
+    "mesaj": "IKEA PAX planım için bağımsız montaj teklifi almak istiyorum",
+    "ilgili": [
+      2,
+      4,
+      8
+    ],
+    "odak": "48%"
+  },
+  {
+    "id": 13,
+    "yol": "eskisehir-hazir-mutfak-dolabi-montaji",
+    "resim": "mutfak",
+    "kategori": "Oda ve dolap",
+    "hedef": "mutfak-dolabi-montaji",
+    "seo": "Eskişehir Hazır Mutfak Dolabı Montajı Öncesi Ölçüler",
+    "aciklama": "Hazır mutfak siparişinden önce duvar, gider, tezgâh ve ankastre boşluklarını kontrol edin. Eskişehir’de montaj için hangi işi kime vereceğinizi öğrenin.",
+    "alt": "Alt mutfak dolaplarının hizasını su terazisiyle kontrol eden usta",
+    "cagri": "Mutfağınızın planını paylaşın",
+    "metin": "Alt ve üst modülleri, çekmeceleri ve varsa sökülecek eski dolapları birlikte değerlendirelim.",
+    "dugme": "Mutfak dolabı montajını gör",
+    "mesaj": "hazır mutfak dolaplarımın montajı için teklif almak istiyorum",
+    "ilgili": [
+      11,
+      3,
+      1
+    ],
+    "odak": "37%"
+  },
+  {
+    "id": 14,
+    "yol": "tv-unitesi-montajinda-yapilan-hatalar",
+    "resim": "tv-unitesi",
+    "kategori": "Oda ve dolap",
+    "hedef": "tv-unitesi-montaji",
+    "seo": "TV Ünitesi Montajında 7 Hata ve Çözümleri | Eskişehir",
+    "aciklama": "TV ünitesi kurulmadan önce priz, panel, kablo geçişi ve rafların yerini planlayın. Montaj sonrasında sorun çıkarabilen yedi ayrıntıyı kontrol edin.",
+    "alt": "Duvara asılı ceviz TV ünitesinde kablolar için ayrılmış açık bölme",
+    "cagri": "Prizler panelin arkasında kalmasın",
+    "metin": "Ünitenin modelini ve duvar fotoğrafını gönderin. Panel, raf ve alt gövde yerleşimini planlayalım.",
+    "dugme": "TV ünitesi montajına bak",
+    "mesaj": "TV ünitemin panel, raf ve alt modül montajı hakkında bilgi almak istiyorum",
+    "ilgili": [
+      11,
+      10,
+      3
+    ],
+    "odak": "54%"
+  },
+  {
+    "id": 15,
+    "yol": "yatak-odasi-takimi-montaj-suresi",
+    "resim": "yatak-odasi",
+    "kategori": "Oda ve dolap",
+    "hedef": "yatak-odasi-montaji",
+    "seo": "Yatak Odası Takımı Montajı Kaç Saat Sürer? | Eskişehir",
+    "aciklama": "Gardırop mu, karyola mı önce kurulur? Eskişehir’de yatak odası montajını planlamak için süre örneklerini, ölçü hesabını ve teslim listesini kullanın.",
+    "alt": "Ahşap karyolanın yan bağlantısını sabitleyen mobilya ustası",
+    "cagri": "Odanızın kurulum sırasını belirleyelim",
+    "metin": "Karyola, baza, gardırop ve komodin listenizi gönderin. Aynı gün tamamlanabilecek işleri konuşalım.",
+    "dugme": "Yatak odası montajını incele",
+    "mesaj": "yatak odası takımım için fiyat ve kurulum süresi öğrenmek istiyorum",
+    "ilgili": [
+      4,
+      5,
+      12
+    ],
+    "odak": "28%"
+  }
+]
